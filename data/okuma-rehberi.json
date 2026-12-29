@@ -1,0 +1,142 @@
+[
+  {
+    "id": "o-01",
+    "level": "Kademe 1 — Giriş & Tarihçe",
+    "title": "Zühd ve İlk Nüveler",
+    "author_or_path": "01-dunu-tarihce/01-zuht-ve-ilk-nuveler.md",
+    "focus": "Köken tartışması, erken zühd ve sûfî etimolojisi"
+  },
+  {
+    "id": "o-02",
+    "level": "Kademe 1 — Giriş & Tarihçe",
+    "title": "Bağdat–Horasan Ekolleri ve Tarikatlaşma",
+    "author_or_path": "01-dunu-tarihce/02-bagdat-horasan-ekolleri.md",
+    "focus": "Sahv–sekr gerilimi, melâmet, klasik tedvin ve Gazzâlî"
+  },
+  {
+    "id": "o-03",
+    "level": "Kademe 1 — Giriş & Tarihçe",
+    "title": "Tasavvuf ve Tarikatlar Tarihi",
+    "author_or_path": "Mustafa Kara",
+    "focus": "Tarihsel ve kurumsal çerçeveye dengeli Türkçe giriş"
+  },
+  {
+    "id": "o-04",
+    "level": "Kademe 1 — Giriş & Tarihçe",
+    "title": "Tasavvufun Oluşumu",
+    "author_or_path": "Ahmet T. Karamustafa",
+    "focus": "Erken dönem tasavvufunun akademik ve eleştirel analizi"
+  },
+  {
+    "id": "o-05",
+    "level": "Kademe 1 — Giriş & Tarihçe",
+    "title": "Tasavvuf Terimleri Sözlüğü",
+    "author_or_path": "Süleyman Uludağ",
+    "focus": "Okuma boyunca yanınızda duracak temel ıstılah rehberi"
+  },
+  {
+    "id": "o-06",
+    "level": "Kademe 2 — Klasik Tedvin & Psikoloji",
+    "title": "er-Riâye li Hukûkillah (seçki)",
+    "author_or_path": "Hâris el-Muhâsibî (ö. 857)",
+    "focus": "Sistematik nefs muhâsebesi, riyâ ve iç gözlem"
+  },
+  {
+    "id": "o-07",
+    "level": "Kademe 2 — Klasik Tedvin & Psikoloji",
+    "title": "er-Risâletü'l-Kuşeyriyye",
+    "author_or_path": "Abdülkerîm el-Kuşeyrî (ö. 1072)",
+    "focus": "Biyografiler, temel kavramlar, hâl ve makam sistematiği"
+  },
+  {
+    "id": "o-08",
+    "level": "Kademe 2 — Klasik Tedvin & Psikoloji",
+    "title": "Keşfü'l-Mahcûb",
+    "author_or_path": "Ali b. Osman el-Hücvirî (ö. 1072?)",
+    "focus": "Erken fırkalar ve sahv–sekr karşılaştırmaları"
+  },
+  {
+    "id": "o-09",
+    "level": "Kademe 2 — Klasik Tedvin & Psikoloji",
+    "title": "el-Münkız mine'd-Dalâl & İhyâ seçkileri",
+    "author_or_path": "Ebû Hâmid el-Gazzâlî (ö. 1111)",
+    "focus": "Epistemolojik arayış, zevk bilgisi ve kalp eğitimi"
+  },
+  {
+    "id": "o-10",
+    "level": "Kademe 2 — Klasik Tedvin & Psikoloji",
+    "title": "Zikru'n-Nisve (Early Sufi Women)",
+    "author_or_path": "Ebû Abdurrahman es-Sülemî (ö. 1021) / Cornell",
+    "focus": "Erken dönem kadın sûfîlerin hikmet ve zühd mirası"
+  },
+  {
+    "id": "o-11",
+    "level": "Kademe 3 — Nazarî İrfan & Edebiyat",
+    "title": "Mantıku't-Tayr",
+    "author_or_path": "Ferîdüddin Attâr (ö. 1221)",
+    "focus": "Sembolik yolculuk, Sîmurg alegorisi ve yedi vadi"
+  },
+  {
+    "id": "o-12",
+    "level": "Kademe 3 — Nazarî İrfan & Edebiyat",
+    "title": "Dîvân ve Risâletü'n-Nushiyye",
+    "author_or_path": "Yunus Emre (ö. 1320?)",
+    "focus": "Anadolu Türkçesiyle ahlak, gönül ve irfan dili (Tatçı neşri)"
+  },
+  {
+    "id": "o-13",
+    "level": "Kademe 3 — Nazarî İrfan & Edebiyat",
+    "title": "Mesnevî-i Ma'nevî & Fîhi Mâ Fîh",
+    "author_or_path": "Mevlânâ Celâleddîn Rûmî (ö. 1273)",
+    "focus": "Şerhli/notlu çeviri eşliğinde bağlamı koruyan okuma"
+  },
+  {
+    "id": "o-14",
+    "level": "Kademe 3 — Nazarî İrfan & Edebiyat",
+    "title": "İbnü'l-Arabî: Bilgi ve Varlık Rehberi",
+    "author_or_path": "William C. Chittick & Ekrem Demirli",
+    "focus": "Fusûsü'l-Hikem ve Fütûhât öncesinde kavramsal hazırlık"
+  },
+  {
+    "id": "o-15",
+    "level": "Kademe 3 — Nazarî İrfan & Edebiyat",
+    "title": "Mektûbât (seçki) & Apokrif Vakalar",
+    "author_or_path": "İmâm-ı Rabbânî (ö. 1624) · 04-alintilar-ve-metin-tenkidi/",
+    "focus": "Vahdet-i şühûd dengesi ve metin tenkidi refleksi"
+  },
+  {
+    "id": "o-16",
+    "level": "Kademe 4 — Modernite & Gelecek",
+    "title": "İslam'ın Mistik Boyutları & Sufism",
+    "author_or_path": "Annemarie Schimmel · Alexander Knysh",
+    "focus": "Karşılaştırmalı ve modern tarih yazımı perspektifi"
+  },
+  {
+    "id": "o-17",
+    "level": "Kademe 4 — Modernite & Gelecek",
+    "title": "İslam'da Dini Düşüncenin Yeniden Doğuşu",
+    "author_or_path": "Muhammed İkbal (ö. 1938)",
+    "focus": "Modernleşme, benlik felsefesi ve dinamik tasavvuf okuması"
+  },
+  {
+    "id": "o-18",
+    "level": "Kademe 4 — Modernite & Gelecek",
+    "title": "İnsan ve Tabiat",
+    "author_or_path": "Seyyed Hossein Nasr",
+    "focus": "Ekolojik kriz ve kutsal kozmoloji eleştirisi"
+  },
+  {
+    "id": "o-19",
+    "level": "Kademe 4 — Modernite & Gelecek",
+    "title": "Tefekkür & İslami Psikoloji",
+    "author_or_path": "Malik Badri · Abdallah Rothman",
+    "focus": "Bilişsel bilimler, psikoterapi ve murâkabe diyaloğu"
+  },
+  {
+    "id": "o-20",
+    "level": "Kademe 4 — Modernite & Gelecek",
+    "title": "Dijital Tasavvuf ve Yapay Zeka",
+    "author_or_path": "02-bugunu-modern-donem/ & 03-yarini-gelecek-perspektifi/",
+    "focus": "Dijital kültür, dikkat ekonomisi ve insan-ı kâmil tartışmaları"
+  }
+]

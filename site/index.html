@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="parchment">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tasavvuf — İnteraktif Araştırma, Kronoloji ve İrfan Atlası</title>
+  <meta name="description" content="Tasavvuf tarihini, temel ıstılahlarını, metin tenkidi vakalarını, kaynakçasını ve kademeli okuma müfredatını bir araya getiren açık araştırma atlası." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#atlas" class="brand" id="brand-link" aria-label="Ana Sayfa">
+        <span class="brand-mark" aria-hidden="true">۞</span>
+        <span class="brand-text">
+          <strong>tasavvuf</strong>
+          <small>İrfan Araştırma Atlası</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Ana Gezinti">
+        <button class="nav-btn is-active" data-view="atlas" type="button">Atlas &amp; Okuma</button>
+        <button class="nav-btn" data-view="kronoloji" type="button">Kronoloji</button>
+        <button class="nav-btn" data-view="sozluk" type="button">Kavram Sözlüğü</button>
+        <button class="nav-btn" data-view="tenkit" type="button">Metin Tenkidi</button>
+        <button class="nav-btn" data-view="kaynakca" type="button">Kaynakça &amp; Müfredat</button>
+      </nav>
+
+      <div class="header-actions">
+        <button id="open-search-btn" class="icon-btn search-trigger" type="button" title="Global Arama (Ctrl+K)">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <span class="search-label">Ara...</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <button id="theme-toggle-btn" class="icon-btn" type="button" title="Tema değiştir (Parşömen / Gece Mürekkebi)" aria-label="Tema değiştir">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <a class="icon-btn repo-link" href="https://github.com/bahattinyunus/tasavvuf" target="_blank" rel="noopener noreferrer" title="GitHub Deposu">
+          GitHub ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <!-- VIEW: ATLAS & READING -->
+    <section id="view-atlas" class="view is-active" aria-label="Atlas ve Okuma">
+      <div class="hero">
+        <p class="hero-kicker">AÇIK ARAŞTIRMA &amp; DOKÜMANTASYON ARŞİVİ</p>
+        <h1>Tasavvufun Dünü, Bugünü ve Yarını</h1>
+        <p class="hero-lead">
+          Zühd çekirdeğinden klasik tedvine, Ekberî metafizikten Anadolu–Osmanlı irfanına, dijital cemaatlerden yapay zeka ve ekoloji tartışmalarına uzanan kaynak-odaklı açık atlas.
+        </p>
+        <div class="stats-grid" id="hero-stats"></div>
+      </div>
+
+      <div id="atlas-modules" class="modules-stack"></div>
+    </section>
+
+    <!-- VIEW: CHAPTER READER -->
+    <section id="view-bolum" class="view" aria-label="Bölüm Okuyucu">
+      <div class="reader-layout">
+        <aside class="reader-sidebar" aria-label="Bölüm Listesi">
+          <div class="sidebar-head">
+            <button class="text-btn" id="back-to-atlas-btn" type="button">← Tüm Modüller</button>
+          </div>
+          <nav id="reader-tree" class="reader-tree"></nav>
+        </aside>
+
+        <article class="reader-article-wrap">
+          <div class="reader-meta" id="reader-meta"></div>
+          <div class="prose" id="reader-content"></div>
+          <div class="reader-pager" id="reader-pager"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- VIEW: TIMELINE -->
+    <section id="view-kronoloji" class="view" aria-label="Kronoloji">
+      <div class="section-head">
+        <div>
+          <p class="hero-kicker">7. YÜZYILDAN 21. YÜZYILA</p>
+          <h2>Tasavvuf Kronolojisi</h2>
+          <p class="section-sub">Kırılma noktaları, kurucu şahsiyetler ve dönemler arası geçişler. Tüm tarihler Milâdî takvime göredir.</p>
+        </div>
+        <div class="filter-bar">
+          <input id="kronoloji-search" class="input-field" type="search" placeholder="İsim, olay veya eser filtrele..." />
+          <div class="pill-group" id="kronoloji-eras"></div>
+        </div>
+      </div>
+      <div id="kronoloji-list" class="timeline-list"></div>
+    </section>
+
+    <!-- VIEW: GLOSSARY -->
+    <section id="view-sozluk" class="view" aria-label="Kavram Sözlüğü">
+      <div class="section-head">
+        <div>
+          <p class="hero-kicker">TEMEL ISTILAHLAR</p>
+          <h2>Kavramlar Sözlüğü</h2>
+          <p class="section-sub">Dönem duyarlılığını gözeten, kategori ve harf filtreli alfabetik başvuru dizini.</p>
+        </div>
+        <div class="filter-bar">
+          <input id="sozluk-search" class="input-field" type="search" placeholder="Kavram veya tanım ara..." />
+          <div class="pill-group" id="sozluk-categories"></div>
+        </div>
+        <div class="az-bar" id="sozluk-az" aria-label="Alfabetik filtre"></div>
+      </div>
+      <div id="sozluk-grid" class="glossary-grid"></div>
+    </section>
+
+    <!-- VIEW: TEXT CRITICISM & APOCRYPHAL CASES -->
+    <section id="view-tenkit" class="view" aria-label="Metin Tenkidi">
+      <div class="section-head">
+        <div>
+          <p class="hero-kicker">KAYNAK SADAKATİ &amp; DOĞRULAMA</p>
+          <h2>Apokrif Sözler ve Metin Tenkidi</h2>
+          <p class="section-sub">Popüler dolaşımdaki yanlış atıflar, çeviri çarpıtmaları ve doğrulanmış klasik ölçütler.</p>
+        </div>
+        <div class="filter-bar">
+          <input id="tenkit-search" class="input-field" type="search" placeholder="İfade, müellif veya bulgu ara..." />
+          <div class="pill-group" id="tenkit-verdicts"></div>
+        </div>
+      </div>
+      <div id="tenkit-grid" class="cases-grid"></div>
+      <div class="tenkit-cta">
+        <p>Her vakanın ayrıntılı filolojik incelemesi ve 4 adımlı doğrulama protokolü için:</p>
+        <div class="cta-buttons">
+          <button class="primary-btn" type="button" data-open-chapter="04-alintilar-ve-metin-tenkidi__apokrif-sozler-ve-vaka-analizleri">
+            Vaka Analizlerini Oku
+          </button>
+          <button class="secondary-btn" type="button" data-open-chapter="04-alintilar-ve-metin-tenkidi__klasik-divan-ve-risaleler">
+            Doğrulama Protokolü
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW: BIBLIOGRAPHY & CURRICULUM -->
+    <section id="view-kaynakca" class="view" aria-label="Kaynakça ve Okuma Müfredatı">
+      <div class="section-head">
+        <div>
+          <p class="hero-kicker">AKADEMİK TEMEL &amp; ÇALIŞMA PLANI</p>
+          <h2>Okuma Müfredatı ve Kaynakça</h2>
+          <p class="section-sub">Kademeli okuma ilerlemeniz tarayıcınızda yerel olarak saklanır.</p>
+        </div>
+      </div>
+
+      <div class="curriculum-panel">
+        <div class="curriculum-head">
+          <h3>4 Kademeli Okuma Müfredatı</h3>
+          <div class="progress-wrap">
+            <span id="curriculum-progress-text">0 / 0 tamamlandı</span>
+            <div class="progress-track"><div class="progress-fill" id="curriculum-progress-fill"></div></div>
+          </div>
+        </div>
+        <div id="curriculum-list" class="curriculum-list"></div>
+      </div>
+
+      <div class="bib-panel">
+        <div class="section-head compact">
+          <h3>Klasik ve Akademik Kaynakça</h3>
+          <div class="filter-bar">
+            <input id="kaynakca-search" class="input-field" type="search" placeholder="Yazar veya eser ara..." />
+            <div class="pill-group" id="kaynakca-sections"></div>
+          </div>
+        </div>
+        <div id="kaynakca-list" class="bib-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>tasavvuf</strong> — Kaynak-odaklı açık araştırma deposu · MIT Lisansı</p>
+      <p class="footer-note">Veriler doğrudan depo Markdown dosyalarından <code>scripts/build_atlas_data.py</code> ile deterministik olarak üretilir.</p>
+    </div>
+  </footer>
+
+  <!-- GLOBAL SEARCH MODAL -->
+  <div id="search-modal" class="modal" hidden aria-modal="true" role="dialog" aria-label="Küresel Arama">
+    <div class="modal-backdrop" id="search-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-search-bar">
+        <span aria-hidden="true">⌕</span>
+        <input id="global-search-input" type="search" placeholder="Bölümler, kavramlar, kronoloji, apokrif vakalar ve kaynakçada ara..." autocomplete="off" />
+        <button id="close-search-btn" class="text-btn" type="button">ESC</button>
+      </div>
+      <div id="global-search-results" class="modal-results"></div>
+    </div>
+  </div>
+
+  <script src="./atlas-bundle.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

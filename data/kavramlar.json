@@ -1,0 +1,485 @@
+[
+  {
+    "id": "adab",
+    "term": "Âdâb",
+    "letter": "A",
+    "category": "Tarikat & Âdâb",
+    "definition": "Gündelik hayat, sohbet, ibadet, yolculuk ve insan ilişkilerinde gözetilen incelik, sınır ve ahlaki ölçü bütünü. \"Tasavvuf baştan sona edeptir\" sözü bu merkeziyeti ifade eder."
+  },
+  {
+    "id": "ahval-ve-makamat-hal-ve-makam",
+    "term": "Ahvâl ve Makâmât (Hâl ve Makam)",
+    "letter": "A",
+    "category": "Hâl & Makam",
+    "definition": "Makam, sâlikin çaba, riyazet ve amel ile kazanıp yerleştiği kalıcı ahlaki mertebedir (tövbe, sabır, şükür, tevekkül vb.). Hâl ise kulun iradesi dışında kalbe gelen, geçici ve ilahi lütuf sayılan içsel duygulanım veya tecrübedir (havf, recâ, kabz, bast, vecd vb.)."
+  },
+  {
+    "id": "alem-i-misal",
+    "term": "Âlem-i Misâl",
+    "letter": "A",
+    "category": "Ontoloji & İrfan",
+    "definition": "İşrâkîlik ve Ekberî irfanda maddî âlem (şehâdet) ile soyut ruhlar âlemi (melekût) arasındaki ara imgelem/suret katmanı (Henry Corbin'in \"mundus imaginalis\" kavramıyla incelediği boyut)."
+  },
+  {
+    "id": "ask-muhabbetullah",
+    "term": "Aşk (Muhabbetullah)",
+    "letter": "A",
+    "category": "Hâl & Makam",
+    "definition": "Râbia el-Adeviyye'den Mevlânâ ve Yunus Emre'ye uzanan çizgide, korku ve beklenti hesabının ötesinde Hakk'a duyulan derin sevgi ve yöneliş."
+  },
+  {
+    "id": "a-yan-i-sabite",
+    "term": "A'yân-ı Sâbite",
+    "letter": "A",
+    "category": "Ontoloji & İrfan",
+    "definition": "İbnü'l-Arabî metafiziğinde eşyanın dış dünyada var olmadan önce ilahi ilimdeki ezelî hakikatleri ve imkân suretleri."
+  },
+  {
+    "id": "batin-ve-zahir",
+    "term": "Bâtın ve Zâhir",
+    "letter": "B",
+    "category": "Epistemoloji & Usûl",
+    "definition": "Zâhir, dinin ve metnin dışsal/hukukî/görünen yönü; bâtın, kalbî, ahlaki ve içsel anlam boyutudur. Klasik ana akımda biri diğerini iptal etmez; birlikte bütünlük oluşturur."
+  },
+  {
+    "id": "beka",
+    "term": "Bekâ",
+    "letter": "B",
+    "category": "Hâl & Makam",
+    "definition": "Fenâ (benliğin kötü vasıflardan ve bağımsızlık vehminden erimesi) sonrasında, sâlikin Hakk'ın isimleriyle ve ayık bir şuurla yeniden kalıcı diriliş hâli (bekâ billâh)."
+  },
+  {
+    "id": "biat-intisap",
+    "term": "Biat / İntisap",
+    "letter": "B",
+    "category": "Tarikat & Âdâb",
+    "definition": "Müridin, bir mürşidin rehberliği altında nefs terbiyesine ve ahlaki dönüşüme girmeyi iradî olarak taahhüt etmesi."
+  },
+  {
+    "id": "cem-ve-fark",
+    "term": "Cem ve Fark",
+    "letter": "C",
+    "category": "Hâl & Makam",
+    "definition": "Cem, kulun bütün fiil ve varlıkta yalnızca Hakk'ın kudretini müşahede etmesi; fark, yeniden ayıklığa dönerek kulun sorumluluğunu, sebep-sonuç düzenini ve şer'î ölçüyü fark etmesidir (cem'ü'l-cem olgun denge hâlidir)."
+  },
+  {
+    "id": "cezbe",
+    "term": "Cezbe",
+    "letter": "C",
+    "category": "Hâl & Makam",
+    "definition": "Kişinin kendi gayretiyle değil, ilahi bir çekim ve lütufla aniden derin bir vecd ve yakınlık hâline çekilmesi."
+  },
+  {
+    "id": "cile-erbain",
+    "term": "Çile / Erbain",
+    "letter": "Ç",
+    "category": "Tarikat & Âdâb",
+    "definition": "Sâlikin nefsini arındırmak ve dikkatini toplamak için belirli bir disiplin altında (çoğu kez 40 gün süren erbain) dünya meşgalesinden çekilip yoğun ibadet ve murâkabe yapması."
+  },
+  {
+    "id": "fakr",
+    "term": "Fakr",
+    "letter": "F",
+    "category": "Nefs & Ahlak",
+    "definition": "Yalnızca maddî yoksulluk değil; insanın her an Allah'a muhtaç olduğunu derinden kavraması ve hiçbir şeyi kendi mutlak mülkü saymaması (\"benim değil, emanettir\" bilinci)."
+  },
+  {
+    "id": "fena",
+    "term": "Fenâ",
+    "letter": "F",
+    "category": "Hâl & Makam",
+    "definition": "İnsanın kendi benlik iddiasını, nefsânî tutkularını ve bağımsız varlık vehmini ilahi hakikat karşısında yitirmesi (fenâ fi'l-ef'âl, fi's-sıfât, fi'z-zât mertebeleri)."
+  },
+  {
+    "id": "futuvvet",
+    "term": "Fütüvvet",
+    "letter": "F",
+    "category": "Tarikat & Âdâb",
+    "definition": "Yiğitlik, cömertlik, dürüstlük ve başkasını kendine tercih etme (îsâr) temelli gençlik ve esnaf ahlakı geleneği (Anadolu'daki kurumsal karşılığı Ahilik)."
+  },
+  {
+    "id": "gaflet",
+    "term": "Gaflet",
+    "letter": "G",
+    "category": "Nefs & Ahlak",
+    "definition": "İnsanın asıl gayesini, ölümü, sorumluluğunu ve ilahi gözetimi unutarak dünyanın geçici akışına kendini kaptırması (zikirin karşıtı)."
+  },
+  {
+    "id": "halvet",
+    "term": "Halvet",
+    "letter": "H",
+    "category": "Tarikat & Âdâb",
+    "definition": "Kalbi arındırmak ve içsel dikkati derinleştirmek amacıyla belirli bir süre dünya meşgalesinden ve kalabalıktan çekilme (uzlet)."
+  },
+  {
+    "id": "halvet-der-encumen",
+    "term": "Halvet der Encümen",
+    "letter": "H",
+    "category": "Tarikat & Âdâb",
+    "definition": "Nakşibendî ilkesi: \"Halk içinde Hak ile olmak\". İnsanın bedenen toplum, iş ve aile hayatının içinde bulunurken kalben uyanık ve Allah'la bağını koruyarak yaşaması."
+  },
+  {
+    "id": "havf-ve-reca",
+    "term": "Havf ve Recâ",
+    "letter": "H",
+    "category": "Hâl & Makam",
+    "definition": "Allah'ın azameti ve kişinin kendi kusurları karşısındaki korku/çekinme (havf) ile rahmete duyulan ümit (recâ) arasındaki psikolojik denge."
+  },
+  {
+    "id": "hazarat-i-hams",
+    "term": "Hazarât-ı Hams",
+    "letter": "H",
+    "category": "Ontoloji & İrfan",
+    "definition": "Ekberî irfanda varlığın beş ana tecellî mertebesi: Mutlak gayb (zât), ceberût/ervâh, melekût/misâl, mülk/şehâdet ve tümünü kuşatan insan-ı kâmil."
+  },
+  {
+    "id": "hikmet",
+    "term": "Hikmet",
+    "letter": "H",
+    "category": "Epistemoloji & Usûl",
+    "definition": "Eşyanın hakikatini ve sebep-sonuç düzenini yerli yerince bilip buna uygun davranma melekesi."
+  },
+  {
+    "id": "husu",
+    "term": "Huşû",
+    "letter": "H",
+    "category": "Hâl & Makam",
+    "definition": "İbadette ve hayatta kalbin dağınıklıktan kurtulup derin saygı, tevazu ve odaklanmış sükûnet içinde olması."
+  },
+  {
+    "id": "ibahilik",
+    "term": "İbâhîlik",
+    "letter": "İ",
+    "category": "Epistemoloji & Usûl",
+    "definition": "\"Hakikate ulaştım\" iddiasıyla dinin ve ahlakın temel sınırlarını (şeriatı) terk etme sapması; klasik bütün ana akım sûfîler tarafından kesin olarak reddedilmiştir."
+  },
+  {
+    "id": "icazet-ve-hilafet",
+    "term": "İcâzet ve Hilâfet",
+    "letter": "İ",
+    "category": "Tarikat & Âdâb",
+    "definition": "Seyr-i sülûkunu tamamlayan ve ehliyeti onaylanan sâlike mürşidi tarafından verilen irşad ve eğitim aktarım yetkisi belgesi."
+  },
+  {
+    "id": "ihlas",
+    "term": "İhlâs",
+    "letter": "İ",
+    "category": "Nefs & Ahlak",
+    "definition": "Amel ve niyeti insanların övgüsünden, gösterişten ve gizli çıkar beklentisinden arındırıp yalnızca Allah rızasına has kılma (riyânın zıttı)."
+  },
+  {
+    "id": "ihsan",
+    "term": "İhsân",
+    "letter": "İ",
+    "category": "Nefs & Ahlak",
+    "definition": "Cibrîl hadisinde tanımlanan en yüksek kulluk bilinci: \"Allah'ı görüyormuşçasına ibadet etmek; sen O'nu görmesen de O seni görür.\""
+  },
+  {
+    "id": "ilim-marifet-irfan",
+    "term": "İlim – Marifet – İrfan",
+    "letter": "İ",
+    "category": "Epistemoloji & Usûl",
+    "definition": "İlim, yöntemli ve ölçülebilir sistematik bilgi; marifet, varlığın eserleri üzerinden sezilen tanıma ve kavrama; irfan, bu bilginin kalp, tefekkür ve hâl ile olgunlaşıp basiret, edep ve sorumluluğa dönüşmüş hâlidir."
+  },
+  {
+    "id": "insan-i-kamil",
+    "term": "İnsan-ı Kâmil",
+    "letter": "İ",
+    "category": "Ontoloji & İrfan",
+    "definition": "İlahi isimlerin bütününü dengeli biçimde yansıtan, ahlaki ve manevi olgunluğa erişmiş ideal/yetkin insan tasavvuru."
+  },
+  {
+    "id": "isar",
+    "term": "Îsâr",
+    "letter": "İ",
+    "category": "Nefs & Ahlak",
+    "definition": "Kendi ihtiyacı varken bile başkasının ihtiyacını ve iyiliğini öne alma; cömertliğin ve kardeşliğin en yüksek mertebesi."
+  },
+  {
+    "id": "isari-tefsir",
+    "term": "İşârî Tefsir",
+    "letter": "İ",
+    "category": "Epistemoloji & Usûl",
+    "definition": "Kur'an'ın zâhirî ve dilbilimsel anlamını bozmadan, ayetlerin kalbe açtığı ahlaki ve mânevî işaretleri yorumlama yöntemi (ör. Kuşeyrî, İsmail Hakkı Bursevî)."
+  },
+  {
+    "id": "kabz-ve-bast",
+    "term": "Kabz ve Bast",
+    "letter": "K",
+    "category": "Hâl & Makam",
+    "definition": "Sâlikin iç dünyasında zaman zaman yaşadığı manevi daralma/sıkışma (kabz) ile ferahlık/açılım (bast) hâlleri; ikisi de geçicidir ve terbiye sürecinin parçasıdır."
+  },
+  {
+    "id": "kalb-ruh-sir",
+    "term": "Kalb – Rûh – Sır",
+    "letter": "K",
+    "category": "Ontoloji & İrfan",
+    "definition": "Tasavvuf psikolojisinde insanın derinlik katmanları; kalb değişime ve ilahi hitaba açık idrak merkezi, rûh hayat ve aşkınlık ilkesi, sır ise benlikten arınmış en ince şahitlik alanıdır."
+  },
+  {
+    "id": "kanaat",
+    "term": "Kanâat",
+    "letter": "K",
+    "category": "Nefs & Ahlak",
+    "definition": "Meşru çaba gösterdikten sonra eldekine razı olma, hırs ve tüketim çılgınlığına karşı içsel zenginliği koruma tavrı."
+  },
+  {
+    "id": "keramet",
+    "term": "Kerâmet",
+    "letter": "K",
+    "category": "Epistemoloji & Usûl",
+    "definition": "Olağanüstü görülen hâl; ancak klasik tasavvufta en büyük keramet doğaüstü gösteri değil, istikâmet (ahlakta ve kullukta doğruluk ve kararlılık) kabul edilir."
+  },
+  {
+    "id": "kesf",
+    "term": "Keşf",
+    "letter": "K",
+    "category": "Epistemoloji & Usûl",
+    "definition": "Akıl yürütme ve duyu verilerinin ötesinde, kalp safiyetiyle manaların perdesiz olarak açılması (klasik kaynaklarda şeriat ve akıl ölçüsüyle sınanmadan delil sayılmaz)."
+  },
+  {
+    "id": "kutup-gavs",
+    "term": "Kutup / Gavs",
+    "letter": "K",
+    "category": "Ontoloji & İrfan",
+    "definition": "Özellikle geç klasik velâyet teorisinde her çağda mânevî olgunluk ve irşad bakımından merkezi konuma sahip olduğuna inanılan örnek şahsiyet."
+  },
+  {
+    "id": "letaif",
+    "term": "Letâif",
+    "letter": "L",
+    "category": "Ontoloji & İrfan",
+    "definition": "Özellikle Kübrevî ve Nakşibendî–Müceddidî gelenekte insanın mânevî algı merkezleri (kalb, rûh, sır, hafî, ahfâ vb.) için kullanılan kavram."
+  },
+  {
+    "id": "masiva",
+    "term": "Mâsivâ",
+    "letter": "M",
+    "category": "Ontoloji & İrfan",
+    "definition": "\"O'ndan (Allah'tan) başka her şey\". Tasavvufta amaç dünyayı yok etmek değil, kalbi mâsivâya bağımlı olmaktan kurtarmaktır."
+  },
+  {
+    "id": "melamet",
+    "term": "Melâmet",
+    "letter": "M",
+    "category": "Tarikat & Âdâb",
+    "definition": "Riyâ ve manevi kibirden korunmak amacıyla iyilik ve ibadetleri gizleyip nefsi sürekli kınama ve övgüden kaçma tavrı (Nîşâbur / Horasan çizgisi)."
+  },
+  {
+    "id": "muhasebe",
+    "term": "Muhâsebe",
+    "letter": "M",
+    "category": "Nefs & Ahlak",
+    "definition": "İnsanın bir eylemden önce, eylem sırasında ve sonrasında niyetini, düşüncesini ve davranışını dürüstçe hesaba çekmesi (Hâris el-Muhâsibî'nin kurucu kavramı)."
+  },
+  {
+    "id": "murakabe",
+    "term": "Murâkabe",
+    "letter": "M",
+    "category": "Nefs & Ahlak",
+    "definition": "Kalbin ve zihnin her an ilahi gözetim altında olduğu bilinciyle iç dünyanın uyanık takibi."
+  },
+  {
+    "id": "mursid-ve-murid",
+    "term": "Mürşid ve Mürîd",
+    "letter": "M",
+    "category": "Tarikat & Âdâb",
+    "definition": "Mürşid, yol bilen, nefsin tuzaklarını tanıyan ve ehliyetli mânevî rehber; mürîd ise kendi iradesiyle arınma ve olgunlaşma talep eden yolcudur (sâlik)."
+  },
+  {
+    "id": "nefs-ve-mertebeleri",
+    "term": "Nefs ve Mertebeleri",
+    "letter": "N",
+    "category": "Nefs & Ahlak",
+    "definition": "İnsandaki ego, arzu ve benlik merkezi. Klasik tasavvufta genellikle yedi eğitim mertebesi üzerinden anlatılır: emmâre (kötülüğü emreden), levvâme (kendini kınayan), mülhime (ilham alan), mutmainne (huzura ermiş), râziye (razı olan), marziyye (razı olunan), kâmile/sâfiye (olgunlaşmış)."
+  },
+  {
+    "id": "rabita",
+    "term": "Râbıta",
+    "letter": "R",
+    "category": "Tarikat & Âdâb",
+    "definition": "Özellikle Nakşibendî geleneğinde sâlikin kalbini manevi odaklanmayla mürşidin ahlaki ve ruhani timsaline yöneltme pratiği (modern dönemde en çok tartışılan kavramlardan biridir)."
+  },
+  {
+    "id": "riya",
+    "term": "Riyâ",
+    "letter": "R",
+    "category": "Nefs & Ahlak",
+    "definition": "İbadet ve iyiliği Allah için değil insanların beğenisi, itibarı veya övgüsü için yapma hastalığı (gizli şirk uyarısı)."
+  },
+  {
+    "id": "riyazet",
+    "term": "Riyâzet",
+    "letter": "R",
+    "category": "Nefs & Ahlak",
+    "definition": "Nefsin aşırı arzu ve alışkanlıklarını (yeme, konuşma, uyku, hırs) ölçülü biçimde dizginleyerek iradeyi güçlendirme eğitimi."
+  },
+  {
+    "id": "sahv-ve-sekr",
+    "term": "Sahv ve Sekr",
+    "letter": "S",
+    "category": "Hâl & Makam",
+    "definition": "Sahv, ayıklık, temkin ve ölçülü şuur hâli (Bağdat/Cüneyd çizgisi); sekr, yoğun aşk ve vecd hâlinde kişinin geçici olarak aklî denetimi yitirmesi (Horasan/Bâyezîd çizgisi)."
+  },
+  {
+    "id": "sema",
+    "term": "Semâ",
+    "letter": "S",
+    "category": "Tarikat & Âdâb",
+    "definition": "Kelime anlamı \"dinleme\" olup, özellikle Mevlevî geleneğinde ney, kudüm ve ilâhi eşliğinde yapılan sembolik zikir ve devir âyini."
+  },
+  {
+    "id": "seyr-i-suluk",
+    "term": "Seyr-i Sülûk",
+    "letter": "S",
+    "category": "Tarikat & Âdâb",
+    "definition": "Sâlikin bir rehber eşliğinde nefsini terbiye ederek mertebe mertebe olgunlaşma yolculuğu."
+  },
+  {
+    "id": "sidk",
+    "term": "Sıdk",
+    "letter": "S",
+    "category": "Nefs & Ahlak",
+    "definition": "Sözde, niyette, hâlde ve davranışta köklü doğruluk; iç ile dışın, iddia ile yaşantının örtüşmesi."
+  },
+  {
+    "id": "silsile",
+    "term": "Silsile",
+    "letter": "S",
+    "category": "Tarikat & Âdâb",
+    "definition": "Bir tarikatın manevi eğitim ve icâzet zincirinin kesintisiz biçimde Hz. Muhammed'e dayandırılması."
+  },
+  {
+    "id": "sohbet",
+    "term": "Sohbet",
+    "letter": "S",
+    "category": "Tarikat & Âdâb",
+    "definition": "Tasavvufta bilgi aktarımından öte; olgun bir rehberin ve sâliklerin aynı mecliste sessizlik, edep ve canlı ahlaki etkileşim içinde bulunması."
+  },
+  {
+    "id": "satahat",
+    "term": "Şatahat",
+    "letter": "Ş",
+    "category": "Epistemoloji & Usûl",
+    "definition": "Yoğun vecd ve fenâ hâlinde söylenen, zâhiren alışılmadık veya şok edici görünen taşkın sözler (örn. Hallâc'ın \"Ene'l-Hak\" ifadesi)."
+  },
+  {
+    "id": "seriat-tarikat-marifet-hakikat",
+    "term": "Şeriat – Tarikat – Marifet – Hakikat",
+    "letter": "Ş",
+    "category": "Epistemoloji & Usûl",
+    "definition": "Özellikle Anadolu irfanında birbirini iptal eden değil, kuşatan ve derinleştiren dört aşama: dış ölçü (şeriat), iç terbiye yolu (tarikat), hikmetli kavrayış (marifet) ve yaşanmış tevhid (hakikat)."
+  },
+  {
+    "id": "takva",
+    "term": "Takvâ",
+    "letter": "T",
+    "category": "Nefs & Ahlak",
+    "definition": "Kişinin manevi ve ahlaki sınırları koruma bilinciyle sakınarak yaşaması."
+  },
+  {
+    "id": "tecelli",
+    "term": "Tecellî",
+    "letter": "T",
+    "category": "Ontoloji & İrfan",
+    "definition": "İlahi isim, sıfat ve nûrların âlemde, olaylarda ve insan kalbinde farklı derecelerde görünmesi ve yansıması."
+  },
+  {
+    "id": "tenzih-ve-tesbih",
+    "term": "Tenzîh ve Teşbîh",
+    "letter": "T",
+    "category": "Ontoloji & İrfan",
+    "definition": "İbnü'l-Arabî düşüncesinde çift denge: Allah'ın hiçbir yaratılmışa benzemediğini vurgulayan aşkınlık (tenzîh) ile her varlığın O'nun isimlerini yansıttığını ifade eden yakınlık (teşbîh)."
+  },
+  {
+    "id": "tevbe",
+    "term": "Tevbe",
+    "letter": "T",
+    "category": "Hâl & Makam",
+    "definition": "Sâlikin ilk makamı; yalnızca sözle özür dilemek değil, hatayı fark etme, samimi pişmanlık duyma ve aynı hataya dönmeme iradesiyle yeni bir yöne çevrilme (nasûh tevbe)."
+  },
+  {
+    "id": "tevekkul",
+    "term": "Tevekkül",
+    "letter": "T",
+    "category": "Hâl & Makam",
+    "definition": "Bütün makul sebep ve tedbirlere başvurduktan sonra sonucu Allah'a bırakma ve iç huzurunu koruma (pasif kadercilik veya tembellik değildir)."
+  },
+  {
+    "id": "tevessul",
+    "term": "Tevessül",
+    "letter": "T",
+    "category": "Tarikat & Âdâb",
+    "definition": "Dua ederken salih amel veya mübarek şahsiyetleri vesile kılma anlayışı; modern Selefi ve ıslahatçı tartışmaların önde gelen başlıklarındandır."
+  },
+  {
+    "id": "tezkiye",
+    "term": "Tezkiye",
+    "letter": "T",
+    "category": "Nefs & Ahlak",
+    "definition": "Nefsi kötü huylardan, kibirden, riyâdan ve gafletten arındırma süreci."
+  },
+  {
+    "id": "ubudiyyet",
+    "term": "Ubûdiyyet",
+    "letter": "U",
+    "category": "Nefs & Ahlak",
+    "definition": "İnsanın kul olduğunu bilinciyle kabullenerek bağımlılık ve kibir iddiasından kurtulduğu en yüksek ahlaki özgürlük makamı."
+  },
+  {
+    "id": "vahdet-i-suhud",
+    "term": "Vahdet-i Şühûd",
+    "letter": "V",
+    "category": "Ontoloji & İrfan",
+    "definition": "İmâm-ı Rabbânî'nin geliştirdiği yaklaşım: Birlik varlık düzeyinde değil (vücûd), kulun manevi müşahede düzeyindedir (şühûd); \"her şey O'dur\" değil, \"her şey O'ndandır\"."
+  },
+  {
+    "id": "vahdet-i-vucud",
+    "term": "Vahdet-i Vücûd",
+    "letter": "V",
+    "category": "Ontoloji & İrfan",
+    "definition": "İbnü'l-Arabî ve Ekberî ekolle özdeşleşen ontolojik yaklaşım: Mutlak ve hakiki varlık birdir; âlemdeki çokluk, Hakk'ın isimlerinin farklı mertebelerdeki tecellîleridir."
+  },
+  {
+    "id": "vecd",
+    "term": "Vecd",
+    "letter": "V",
+    "category": "Hâl & Makam",
+    "definition": "İlahi aşk, zikir veya tefekkür esnasında kişinin kendi iradesi dışında kalbini kuşatan yoğun manevi coşku ve kendinden geçme hâli."
+  },
+  {
+    "id": "velayet",
+    "term": "Velâyet",
+    "letter": "V",
+    "category": "Ontoloji & İrfan",
+    "definition": "Kelime anlamıyla \"yakınlık ve dostluk\"; Allah'a gönülden yakın olma, takvâ ve ihlâsla olgunlaşma mertebesi."
+  },
+  {
+    "id": "vird",
+    "term": "Vird",
+    "letter": "V",
+    "category": "Tarikat & Âdâb",
+    "definition": "Sâlikin düzenli olarak her gün okuduğu belirli Kur'an bölümleri, dua ve zikir düzeni."
+  },
+  {
+    "id": "zevk",
+    "term": "Zevk",
+    "letter": "Z",
+    "category": "Epistemoloji & Usûl",
+    "definition": "Kitabî veya kulaktan dolma bilginin (kâl) ötesinde, bir hakikati bizzat tadarak ve yaşayarak (hâl) bilme mertebesi."
+  },
+  {
+    "id": "zikir",
+    "term": "Zikir",
+    "letter": "Z",
+    "category": "Tarikat & Âdâb",
+    "definition": "Unutmaya (gaflet) karşı Allah'ı bilinçli olarak hatırlama ve anma; toplu ve sesli (cehrî) veya sessiz ve kalbî (hafî) olarak icra edilebilir."
+  },
+  {
+    "id": "zuhd",
+    "term": "Zühd",
+    "letter": "Z",
+    "category": "Nefs & Ahlak",
+    "definition": "Dünya nimetlerini bütünüyle yok etmek veya yoksulluğu kutsamak değil; kalbin dünyaya ve mal/statüye bağımlı olmamasını sağlayan içsel özgürlük tavrı."
+  }
+]

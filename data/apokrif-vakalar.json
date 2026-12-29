@@ -1,0 +1,58 @@
+[
+  {
+    "id": "v-01",
+    "quote": "\"Gel, gel, ne olursan ol yine gel...\"",
+    "attributed_to": "Mevlânâ Celâleddîn Rûmî",
+    "verdict": "Tartışmalı / Farklı Müellif",
+    "finding": "Mesnevî'de geçmez; Gölpınarlı ve pek çok araştırmacı rubâîyi daha erken dönemdeki Ebû Saîd-i Ebü'l-Hayr (ö. 1049) çevresine nispet eder."
+  },
+  {
+    "id": "v-02",
+    "quote": "\"Şems-i Tebrîzî'nin 40 Kuralı\"",
+    "attributed_to": "Şems-i Tebrîzî",
+    "verdict": "Modern Kurgu",
+    "finding": "Klasik Makâlât-ı Şems'te yer almaz; Elif Şafak'ın Aşk (2009) romanının kurgusal metnidir."
+  },
+  {
+    "id": "v-03",
+    "quote": "\"Out beyond ideas of wrongdoing and rightdoing, there is a field...\"",
+    "attributed_to": "Mevlânâ Celâleddîn Rûmî",
+    "verdict": "Çeviri Çarpıtması",
+    "finding": "Özgün Farsça beyitte îmân ve küfr kavramları ile secde imgesi yer alır; Coleman Barks uyarlaması İslami bağlamı siler."
+  },
+  {
+    "id": "v-04",
+    "quote": "\"Yaratılanı severim Yaratan'dan ötürü\"",
+    "attributed_to": "Yunus Emre",
+    "verdict": "Varyant / Bağlam Kayması",
+    "finding": "Tenkitli neşirlerde (Tatçı) yaygın biçim \"Yaratılmışı hoş gör / Yaradan'dan ötürü\" şeklindedir; modern görecelik değil merhamet ve hilm bağlamındadır."
+  },
+  {
+    "id": "v-05",
+    "quote": "\"Kuş ölür, sen uçuşu hatırla\"",
+    "attributed_to": "Mevlânâ / Yunus Emre",
+    "verdict": "Yanlış Atıf",
+    "finding": "20. yüzyıl İranlı şair Füruğ Ferruhzad'a (ö. 1967) ait bir dizedir."
+  },
+  {
+    "id": "v-06",
+    "quote": "\"Evrene ne gönderirsen onu alırsın / Bütün evren sana yardım eder\"",
+    "attributed_to": "Mevlânâ / İbnü'l-Arabî",
+    "verdict": "Modern Kurgu",
+    "finding": "Çağdaş New Age / kişisel gelişim ve Paulo Coelho (Simyacı) söylemlerinin anakronik yakıştırmasıdır."
+  },
+  {
+    "id": "v-07",
+    "quote": "\"İlim bir noktaydı, onu cahiller çoğalttı\"",
+    "attributed_to": "Hz. Ali / Klasik Sûfîler",
+    "verdict": "Menkıbe / Şerh Geleneği",
+    "finding": "Klasik şerh literatüründe hikmetli söz olarak nakledilir; ancak kesin hadis/sened isnadı ihtilaflıdır, bu notla aktarılmalıdır."
+  },
+  {
+    "id": "v-08",
+    "quote": "\"Bizim bu yolumuz Kitap ve Sünnet ile kayıtlıdır...\"",
+    "attributed_to": "Cüneyd-i Bağdâdî",
+    "verdict": "Doğrulanmış",
+    "finding": "Kuşeyrî'nin er-Risâletü'l-Kuşeyriyye'sinde kayıtlı erken ve sahih Bağdat ekolü ölçütüdür."
+  }
+]
