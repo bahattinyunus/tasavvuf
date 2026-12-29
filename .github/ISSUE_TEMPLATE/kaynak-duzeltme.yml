@@ -1,0 +1,26 @@
+name: Kaynak / Alıntı Düzeltme Bildirimi
+description: Yanlış atıf, tarih hatası, apokrif söz veya bağlam kayması bildirin.
+title: "[Kaynak Düzeltme] "
+labels: ["metin-tenkidi", "kaynak"]
+body:
+  - type: input
+    id: file_path
+    attributes:
+      label: İlgili Dosya Yolu
+      placeholder: "örn. 01-dunu-tarihce/02-bagdat-horasan-ekolleri.md"
+    validations:
+      required: true
+  - type: textarea
+    id: issue_detail
+    attributes:
+      label: Tespit Edilen Hata / Tartışmalı İfade
+      description: Hatalı tarih, atıf, yazım veya bağlam sorununu açıkça yazın.
+    validations:
+      required: true
+  - type: textarea
+    id: primary_source
+    attributes:
+      label: Önerilen Düzeltme ve Kaynak
+      description: Müellif, eser adı, bab/sayfa veya tenkitli neşir bilgisi ekleyin.
+    validations:
+      required: true

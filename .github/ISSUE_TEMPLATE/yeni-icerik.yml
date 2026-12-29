@@ -1,0 +1,30 @@
+name: Yeni İçerik / Kavram Önerisi
+description: Yeni bölüm, kavram, kronoloji maddesi veya web atlası geliştirmesi önerin.
+title: "[Öneri] "
+labels: ["icerik", "gelistirme"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: İlgili Modül
+      options:
+        - "01-dunu-tarihce/"
+        - "02-bugunu-modern-donem/"
+        - "03-yarini-gelecek-perspektifi/"
+        - "04-alintilar-ve-metin-tenkidi/"
+        - "docs/ (kronoloji, sözlük, kaynakça, okuma rehberi)"
+        - "site/ veya scripts/"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Önerilen Başlık ve Kapsam
+      description: Konunun depoya katacağı akademik veya işlevsel değeri özetleyin.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Temel Kaynaklar
+      description: Dayandırılabilecek klasik veya akademik eserleri listeleyin.
