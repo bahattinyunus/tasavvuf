@@ -1,0 +1,61 @@
+# Klasik ve Akademik Kaynakça
+
+> [← Ana Sayfa](../README.md) · [Kronoloji](./kronoloji.md) · [Kavram Sözlüğü](./kavram-sozlugu.md)
+
+Bu kaynakça, `tasavvuf-atlasi` araştırmalarında başvurulan temel klasik eserler ile modern Türkçe ve uluslararası akademik literatürü kategorize edilmiş hâlde sunar.
+
+---
+
+## 1. Klasik El Kitapları ve Erken Risaleler
+
+- **Hâris el-Muhâsibî** (ö. 857), *er-Riâye li Hukûkillah* (Kalp muhasebesi ve iç gözlem).
+- **Ebû Nasr es-Serrâc** (ö. 988), *el-Lüma' fi't-Tasavvuf* (En erken savunma ve ıstılah derlemesi).
+- **Ebû Bekir el-Kelâbâzî** (ö. 990), *et-Taarruf li Mezhebi Ehli't-Tasavvuf* (Sünnî kelâmla uyum metni).
+- **Ebû Tâlib el-Mekkî** (ö. 996), *Kûtü'l-Kulûb* (İbadetlerin iç anlamı ve ahlak eğitimi).
+- **Abdülkerîm el-Kuşeyrî** (ö. 1045), *er-Risâletü'l-Kuşeyriyye* (Klasik biyografi, hâl ve makam el kitabı).
+- **Ali b. Osman el-Hücvirî** (ö. 1072?), *Keşfü'l-Mahcûb* (En eski Farsça tasavvuf klasiği).
+- **Ebû Hâmid el-Gazzâlî** (ö. 1111), *İhyâü Ulûmi'd-Dîn* ve *el-Münkız mine'd-Dalâl*.
+- **Şehâbeddin Sühreverdî** (ö. 1234), *Avârifü'l-Maârif* (Kurumsal tekke âdâbı).
+
+## 2. Nazarî İrfan ve Klasik Edebiyat
+
+- **Muhyiddin İbnü'l-Arabî** (ö. 1240), *Fusûsü'l-Hikem* ve *el-Fütûhâtü'l-Mekkiyye*.
+- **Sadreddin Konevî** (ö. 1274), *Miftâhu'l-Gayb* ve *et-Tefsîrü'l-Fâtiha* (*İ'câzü'l-Beyân*).
+- **Ferîdüddin Attâr** (ö. 1221), *Mantıku't-Tayr* ve *Tezkiretü'l-Evliyâ*.
+- **Mevlânâ Celâleddîn Rûmî** (ö. 1273), *Mesnevî-i Ma'nevî*, *Dîvân-ı Kebîr* ve *Fîhi Mâ Fîh*.
+- **Yunus Emre** (ö. 1320?), *Dîvân* ve *Risâletü'n-Nushiyye*.
+- **Dâvûd-ı Kayserî** (ö. 1350), *Mukaddime* (*Matlau Husûsi'l-Kilem*).
+- **Abdurrahman Câmî** (ö. 1492), *Nefahâtü'l-Üns*.
+- **İmâm-ı Rabbânî Ahmed Sirhindî** (ö. 1624), *Mektûbât*.
+
+## 3. Türkçe Akademik Literatür
+
+- **Mustafa Kara**, *Tasavvuf ve Tarikatlar Tarihi*, Dergâh Yayınları.
+- **Mustafa Kara**, *Metinlerle Günümüz Tasavvuf Hareketleri*, Dergâh Yayınları.
+- **Süleyman Uludağ**, *Tasavvuf Terimleri Sözlüğü*, Kabalcı Yayıncılık.
+- **Süleyman Uludağ**, *İslâm Düşüncesinin Yapısı*, Dergâh Yayınları.
+- **Ahmet Yaşar Ocak**, *Osmanlı Toplumunda Zındıklar ve Mülhidler* ve *Alevî ve Bektaşî İnançlarının İslâm Öncesi Temelleri* (tarihsel-sosyolojik analizler).
+- **Ekrem Demirli**, *Sadreddin Konevî'de Bilgi ve Varlık* ve *İslâm Metafiziğinde Tanrı ve İnsan*, Kabalcı / İz Yayıncılık.
+- **Mahmud Erol Kılıç**, *Sûfî ve Şiir* ve *Anadolu Tasavvuf Tarihine Giriş*, Sufi Kitap.
+- **Cemal Kurnaz – Mustafa Tatçı**, *Yunus Emre Dîvânı* incelemeleri ve kritik metin çalışmaları.
+- **Ömer Lütfi Barkan**, *"Osmanlı İmparatorluğunda Bir İskân ve Kolonizasyon Metodu Olarak Vakıflar ve Temlikler I: İstila Devirlerinin Kolonizatör Türk Dervişleri ve Zaviyeler"*, *Vakıflar Dergisi* (1942).
+- **TDV İslâm Ansiklopedisi**, ilgili maddeler (*Tasavvuf*, *Zühd*, *Sûfî*, *Tarikat*, *Vahdet-i Vücûd*, *Melâmetiyye*, *Tekke*).
+
+## 4. Uluslararası Akademik Çalışmalar
+
+- **Annemarie Schimmel**, *Mystical Dimensions of Islam* (Türkçesi: *İslam'ın Mistik Boyutları*, Kabalcı).
+- **William C. Chittick**, *The Sufi Path of Knowledge* ve *The Self-Disclosure of God* (İbnü'l-Arabî üzerine).
+- **Alexander Knysh**, *Islamic Mysticism: A Short History* ve *Sufism: A New History of Islamic Mysticism*.
+- **Louis Massignon**, *The Passion of al-Hallāj*.
+- **Henry Corbin**, *Alone with the Alone: Creative Imagination in the Sūfism of Ibn 'Arabī*.
+- **Marshall G. S. Hodgson**, *The Venture of Islam* (tasavvufun İslam medeniyeti içindeki yapısal rolü).
+- **Ahmet T. Karamustafa**, *Sufism: The Formative Period* (Türkçesi: *Tasavvufun Oluşumu*, İstanbul Bilgi Üniversitesi Yayınları).
+
+## 5. Modernite, Psikoloji, Ekoloji ve Yapay Zeka Bağlantılı Kaynaklar
+
+- **Seyyed Hossein Nasr**, *Man and Nature: The Spiritual Crisis in Modern Man* (Türkçesi: *İnsan ve Tabiat*).
+- **Muhammed İkbal**, *The Reconstruction of Religious Thought in Islam* (Türkçesi: *İslam'da Dini Düşüncenin Yeniden Doğuşu*).
+- **Malik Badri**, *Contemplation: An Islamic Psychospiritual Study* (Türkçesi: *Tefekkür*).
+- **Abdallah Rothman**, *Developing a Model of Islamic Psychology and Psychotherapy*.
+- **Martin Lings**, *What is Sufism?* (Türkçesi: *Tasavvuf Nedir?*).
+- **Omid Safi** & **Jawid Mojaddedi**, çağdaş Mevlânâ çevirisi ve popüler kültürde bağlam kaybı üzerine eleştirel çalışmalar.
