@@ -42,7 +42,8 @@ tasavvuf/
 │   ├── 03-tarikatlasma-ve-tekkeler.md
 │   ├── 04-vahdet-i-vucud-ve-irfan.md
 │   ├── 05-anadolu-osmanli-irfani-ve-sanat.md
-│   └── 06-kadin-sufiler-ve-irfan.md
+│   ├── 06-kadin-sufiler-ve-irfan.md
+│   └── 07-kuresel-cografyalar-magrib-afrika-guney-asya.md
 ├── 02-bugunu-modern-donem/
 │   ├── 01-reform-ve-tasfiye-tartismalari.md
 │   ├── 02-kuresellesme-ve-bati-okumalari.md
@@ -57,13 +58,15 @@ tasavvuf/
 │   └── karsilastirmali-serhler.md
 ├── docs/
 │   ├── kronoloji.md
+│   ├── ekoller-ve-tarikatlar.md
 │   ├── kavram-sozlugu.md
 │   ├── kaynakca.md
 │   └── okuma-rehberi.md
 ├── data/                # Markdown'dan deterministik üretilen JSON veri setleri
 ├── scripts/
 │   ├── build_atlas_data.py
-│   └── validate_repo.py
+│   ├── validate_repo.py
+│   └── test_atlas.py
 ├── site/                # Sıfır bağımlılıklı interaktif web atlası
 │   ├── index.html
 │   ├── styles.css
@@ -76,11 +79,11 @@ tasavvuf/
 
 | Modül | Odak Alanı | Dosyalar |
 | :--- | :--- | :--- |
-| **Dünü** | Zühd dönemi, Bağdat–Horasan, tarikatlaşma, irfan, Anadolu–Osmanlı ve kadın sûfîler | [01-zuht-ve-ilk-nuveler.md](./01-dunu-tarihce/01-zuht-ve-ilk-nuveler.md) · [02-bagdat-horasan-ekolleri.md](./01-dunu-tarihce/02-bagdat-horasan-ekolleri.md) · [03-tarikatlasma-ve-tekkeler.md](./01-dunu-tarihce/03-tarikatlasma-ve-tekkeler.md) · [04-vahdet-i-vucud-ve-irfan.md](./01-dunu-tarihce/04-vahdet-i-vucud-ve-irfan.md) · [05-anadolu-osmanli-irfani-ve-sanat.md](./01-dunu-tarihce/05-anadolu-osmanli-irfani-ve-sanat.md) · [06-kadin-sufiler-ve-irfan.md](./01-dunu-tarihce/06-kadin-sufiler-ve-irfan.md) |
+| **Dünü** | Zühd dönemi, Bağdat–Horasan, tarikatlaşma, irfan, Anadolu–Osmanlı, kadın sûfîler ve küresel coğrafyalar | [01-zuht-ve-ilk-nuveler.md](./01-dunu-tarihce/01-zuht-ve-ilk-nuveler.md) · [02-bagdat-horasan-ekolleri.md](./01-dunu-tarihce/02-bagdat-horasan-ekolleri.md) · [03-tarikatlasma-ve-tekkeler.md](./01-dunu-tarihce/03-tarikatlasma-ve-tekkeler.md) · [04-vahdet-i-vucud-ve-irfan.md](./01-dunu-tarihce/04-vahdet-i-vucud-ve-irfan.md) · [05-anadolu-osmanli-irfani-ve-sanat.md](./01-dunu-tarihce/05-anadolu-osmanli-irfani-ve-sanat.md) · [06-kadin-sufiler-ve-irfan.md](./01-dunu-tarihce/06-kadin-sufiler-ve-irfan.md) · [07-kuresel-cografyalar-magrib-afrika-guney-asya.md](./01-dunu-tarihce/07-kuresel-cografyalar-magrib-afrika-guney-asya.md) |
 | **Bugünü** | Reform ve tasfiye tartışmaları, küreselleşme, Batı okumaları ve dijital tasavvuf | [01-reform-ve-tasfiye-tartismalari.md](./02-bugunu-modern-donem/01-reform-ve-tasfiye-tartismalari.md) · [02-kuresellesme-ve-bati-okumalari.md](./02-bugunu-modern-donem/02-kuresellesme-ve-bati-okumalari.md) · [03-dijital-cemaat-ve-algoritmik-zikir.md](./02-bugunu-modern-donem/03-dijital-cemaat-ve-algoritmik-zikir.md) |
 | **Yarını** | Bilişsel bilimler, ekolojik etik, yapay zeka ve insan-ı kâmil felsefesi | [01-bilissel-bilimler-ve-tefekkur.md](./03-yarini-gelecek-perspektifi/01-bilissel-bilimler-ve-tefekkur.md) · [02-ekolojik-etik-ve-emanet.md](./03-yarini-gelecek-perspektifi/02-ekolojik-etik-ve-emanet.md) · [03-yapay-zeka-insan-i-kamil-ve-bilinc.md](./03-yarini-gelecek-perspektifi/03-yapay-zeka-insan-i-kamil-ve-bilinc.md) |
 | **Metin Tenkidi** | Doğrulanmış klasik alıntılar, apokrif söz vakaları ve karşılaştırmalı şerhler | [klasik-divan-ve-risaleler.md](./04-alintilar-ve-metin-tenkidi/klasik-divan-ve-risaleler.md) · [apokrif-sozler-ve-vaka-analizleri.md](./04-alintilar-ve-metin-tenkidi/apokrif-sozler-ve-vaka-analizleri.md) · [karsilastirmali-serhler.md](./04-alintilar-ve-metin-tenkidi/karsilastirmali-serhler.md) |
-| **Referans** | Kronoloji, kavram sözlüğü, kaynakça ve kademeli okuma rehberi | [kronoloji.md](./docs/kronoloji.md) · [kavram-sozlugu.md](./docs/kavram-sozlugu.md) · [kaynakca.md](./docs/kaynakca.md) · [okuma-rehberi.md](./docs/okuma-rehberi.md) |
+| **Referans** | Kronoloji, ekoller/tarikatlar atlası, kavram sözlüğü, kaynakça ve kademeli okuma rehberi | [kronoloji.md](./docs/kronoloji.md) · [ekoller-ve-tarikatlar.md](./docs/ekoller-ve-tarikatlar.md) · [kavram-sozlugu.md](./docs/kavram-sozlugu.md) · [kaynakca.md](./docs/kaynakca.md) · [okuma-rehberi.md](./docs/okuma-rehberi.md) |
 
 ---
 
@@ -253,7 +256,7 @@ Tam ve kategorize edilmiş bibliyografya için: [docs/kaynakca.md](./docs/kaynak
 
 Bu depo, Markdown belgelerini **tek kaynak (*single source of truth*)** kabul ederek deterministik açık veri setleri (`data/*.json`) ve sıfır bağımlılıklı bir interaktif web atlası (`site/`) üretir.
 
-- **Web Atlasını Açma:** [`site/index.html`](./site/index.html) dosyasını doğrudan tarayıcıda açabilirsiniz (harici sunucu veya kurulum gerekmez). Tam metin bölüm okuyucu, `Ctrl+K` küresel arama, zaman çizelgesi, A–Z kavram sözlüğü, apokrif söz denetimi ve yerel ilerleme takibi destekli okuma müfredatı içerir.
+- **Web Atlasını Açma:** [`site/index.html`](./site/index.html) dosyasını doğrudan tarayıcıda açabilirsiniz (harici sunucu veya kurulum gerekmez). Tam metin bölüm okuyucu (içindekiler, okuma çubuğu, yazı boyutu, atıf kopyalama ve okundu takibi), `Ctrl+K` klavye destekli küresel arama, zaman çizelgesi, **Ekoller & Tarikatlar** karşılaştırma matrisi, A–Z kavram sözlüğü + çalışma kartları (*flashcards*), apokrif söz denetimi ve yerel ilerleme takibi destekli okuma müfredatı içerir.
 - **Veri ve Bundle Üretimi:**
   ```bash
   python scripts/build_atlas_data.py

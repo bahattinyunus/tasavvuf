@@ -179,12 +179,13 @@ def check_markdown_tables(errors: list[str]) -> None:
 
 def check_data_and_site(errors: list[str]) -> None:
     thresholds = {
-        "data/kronoloji.json": 35,
-        "data/kavramlar.json": 55,
-        "data/kaynakca.json": 35,
-        "data/apokrif-vakalar.json": 7,
-        "data/okuma-rehberi.json": 12,
-        "data/bolumler.json": 15,
+        "data/kronoloji.json": 45,
+        "data/kavramlar.json": 70,
+        "data/kaynakca.json": 40,
+        "data/apokrif-vakalar.json": 9,
+        "data/okuma-rehberi.json": 15,
+        "data/tarikatlar.json": 15,
+        "data/bolumler.json": 18,
     }
     for rel, minimum in thresholds.items():
         path = ROOT / rel

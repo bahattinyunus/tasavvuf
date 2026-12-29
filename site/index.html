@@ -4,13 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>tasavvuf — İnteraktif Araştırma, Kronoloji ve İrfan Atlası</title>
-  <meta name="description" content="Tasavvuf tarihini, temel ıstılahlarını, metin tenkidi vakalarını, kaynakçasını ve kademeli okuma müfredatını bir araya getiren açık araştırma atlası." />
+  <meta name="description" content="Tasavvuf tarihini, ekol ve tarikatlarını, temel ıstılahlarını, metin tenkidi vakalarını, kaynakçasını ve kademeli okuma müfredatını bir araya getiren açık araştırma atlası." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="header-inner">
       <a href="#atlas" class="brand" id="brand-link" aria-label="Ana Sayfa">
@@ -24,6 +26,7 @@
       <nav class="main-nav" aria-label="Ana Gezinti">
         <button class="nav-btn is-active" data-view="atlas" type="button">Atlas &amp; Okuma</button>
         <button class="nav-btn" data-view="kronoloji" type="button">Kronoloji</button>
+        <button class="nav-btn" data-view="tarikatlar" type="button">Ekoller &amp; Tarikatlar</button>
         <button class="nav-btn" data-view="sozluk" type="button">Kavram Sözlüğü</button>
         <button class="nav-btn" data-view="tenkit" type="button">Metin Tenkidi</button>
         <button class="nav-btn" data-view="kaynakca" type="button">Kaynakça &amp; Müfredat</button>
@@ -52,7 +55,7 @@
         <p class="hero-kicker">AÇIK ARAŞTIRMA &amp; DOKÜMANTASYON ARŞİVİ</p>
         <h1>Tasavvufun Dünü, Bugünü ve Yarını</h1>
         <p class="hero-lead">
-          Zühd çekirdeğinden klasik tedvine, Ekberî metafizikten Anadolu–Osmanlı irfanına, dijital cemaatlerden yapay zeka ve ekoloji tartışmalarına uzanan kaynak-odaklı açık atlas.
+          Zühd çekirdeğinden klasik tedvine, Ekberî metafizikten Anadolu–Osmanlı ve küresel irfan coğrafyalarına, dijital cemaatlerden yapay zeka ve ekoloji tartışmalarına uzanan kaynak-odaklı açık atlas.
         </p>
         <div class="stats-grid" id="hero-stats"></div>
       </div>
@@ -71,8 +74,20 @@
         </aside>
 
         <article class="reader-article-wrap">
-          <div class="reader-meta" id="reader-meta"></div>
+          <div class="reader-top-bar">
+            <div class="reader-meta" id="reader-meta"></div>
+            <div class="reader-toolbar" aria-label="Okuma Araçları">
+              <button class="tool-btn" id="font-dec-btn" type="button" title="Yazı boyutunu küçült">A−</button>
+              <button class="tool-btn" id="font-inc-btn" type="button" title="Yazı boyutunu büyüt">A+</button>
+              <button class="tool-btn" id="mark-read-btn" type="button" title="Bölümü okundu olarak işaretle">✓ Okundu</button>
+              <button class="tool-btn" id="copy-cite-btn" type="button" title="Akademik atıf kopyala">Atıf Kopyala</button>
+              <button class="tool-btn" id="print-chapter-btn" type="button" title="Bölümü yazdır veya PDF kaydet">Yazdır</button>
+            </div>
+          </div>
+
+          <div id="reader-toc" class="reader-toc" hidden></div>
           <div class="prose" id="reader-content"></div>
+          <div id="reader-related-terms" class="related-terms" hidden></div>
           <div class="reader-pager" id="reader-pager"></div>
         </article>
       </div>
@@ -94,13 +109,41 @@
       <div id="kronoloji-list" class="timeline-list"></div>
     </section>
 
+    <!-- VIEW: SCHOOLS & TARIQAS -->
+    <section id="view-tarikatlar" class="view" aria-label="Ekoller ve Tarikatlar">
+      <div class="section-head">
+        <div class="section-head-row">
+          <div>
+            <p class="hero-kicker">KARŞILAŞTIRMALI TARİKAT &amp; EKOL MATRİSİ</p>
+            <h2>Ekoller ve Başlıca Tarikatlar</h2>
+            <p class="section-sub">Kurucu şahsiyet, dönem, coğrafya, zikir/usûl biçimi ve temel klasik metinlere göre karşılaştırmalı atlas.</p>
+          </div>
+          <div class="segmented-control" role="group" aria-label="Görünüm Modu">
+            <button class="seg-btn is-active" id="tarikat-mode-cards" type="button">Kartlar</button>
+            <button class="seg-btn" id="tarikat-mode-table" type="button">Tablo</button>
+          </div>
+        </div>
+        <div class="filter-bar">
+          <input id="tarikatlar-search" class="input-field" type="search" placeholder="Tarikat, kurucu, coğrafya veya metin ara..." />
+          <div class="pill-group" id="tarikatlar-methods"></div>
+        </div>
+      </div>
+      <div id="tarikatlar-container"></div>
+    </section>
+
     <!-- VIEW: GLOSSARY -->
     <section id="view-sozluk" class="view" aria-label="Kavram Sözlüğü">
       <div class="section-head">
-        <div>
-          <p class="hero-kicker">TEMEL ISTILAHLAR</p>
-          <h2>Kavramlar Sözlüğü</h2>
-          <p class="section-sub">Dönem duyarlılığını gözeten, kategori ve harf filtreli alfabetik başvuru dizini.</p>
+        <div class="section-head-row">
+          <div>
+            <p class="hero-kicker">TEMEL ISTILAHLAR</p>
+            <h2>Kavramlar Sözlüğü</h2>
+            <p class="section-sub">Dönem duyarlılığını gözeten, kategori ve harf filtreli alfabetik başvuru dizini ve çalışma kartları.</p>
+          </div>
+          <div class="segmented-control" role="group" aria-label="Sözlük Modu">
+            <button class="seg-btn is-active" id="sozluk-mode-grid" type="button">Sözlük</button>
+            <button class="seg-btn" id="sozluk-mode-cards" type="button">Çalışma Kartları</button>
+          </div>
         </div>
         <div class="filter-bar">
           <input id="sozluk-search" class="input-field" type="search" placeholder="Kavram veya tanım ara..." />
@@ -109,6 +152,7 @@
         <div class="az-bar" id="sozluk-az" aria-label="Alfabetik filtre"></div>
       </div>
       <div id="sozluk-grid" class="glossary-grid"></div>
+      <div id="sozluk-flashcard" class="flashcard-stage" hidden></div>
     </section>
 
     <!-- VIEW: TEXT CRITICISM & APOCRYPHAL CASES -->
@@ -144,7 +188,7 @@
         <div>
           <p class="hero-kicker">AKADEMİK TEMEL &amp; ÇALIŞMA PLANI</p>
           <h2>Okuma Müfredatı ve Kaynakça</h2>
-          <p class="section-sub">Kademeli okuma ilerlemeniz tarayıcınızda yerel olarak saklanır.</p>
+          <p class="section-sub">Kademeli okuma ilerlemeniz tarayıcınızda yerel olarak saklanır. Depo içi metinlere doğrudan tıklayarak okuyabilirsiniz.</p>
         </div>
       </div>
 
@@ -154,6 +198,7 @@
           <div class="progress-wrap">
             <span id="curriculum-progress-text">0 / 0 tamamlandı</span>
             <div class="progress-track"><div class="progress-fill" id="curriculum-progress-fill"></div></div>
+            <button id="reset-curriculum-btn" class="text-btn" type="button" title="Okuma ilerlemesini sıfırla">Sıfırla</button>
           </div>
         </div>
         <div id="curriculum-list" class="curriculum-list"></div>
@@ -185,12 +230,37 @@
     <div class="modal-dialog">
       <div class="modal-search-bar">
         <span aria-hidden="true">⌕</span>
-        <input id="global-search-input" type="search" placeholder="Bölümler, kavramlar, kronoloji, apokrif vakalar ve kaynakçada ara..." autocomplete="off" />
+        <input id="global-search-input" type="search" placeholder="Bölümler, tarikatlar, kavramlar, kronoloji, apokrif vakalar ve kaynakçada ara..." autocomplete="off" />
         <button id="close-search-btn" class="text-btn" type="button">ESC</button>
       </div>
       <div id="global-search-results" class="modal-results"></div>
+      <div class="modal-foot">
+        <span><kbd>↑</kbd> <kbd>↓</kbd> gezin</span>
+        <span><kbd>Enter</kbd> aç</span>
+        <span><kbd>ESC</kbd> kapat</span>
+      </div>
     </div>
   </div>
+
+  <!-- QUICK TERM MODAL -->
+  <div id="term-modal" class="modal" hidden aria-modal="true" role="dialog" aria-label="Kavram Tanımı">
+    <div class="modal-backdrop" id="term-backdrop"></div>
+    <div class="modal-dialog term-dialog">
+      <div class="term-modal-head">
+        <div>
+          <span id="term-modal-cat" class="cat-badge"></span>
+          <h3 id="term-modal-title"></h3>
+        </div>
+        <button id="close-term-btn" class="text-btn" type="button">Kapat</button>
+      </div>
+      <p id="term-modal-def" class="term-modal-def"></p>
+      <div class="term-modal-foot">
+        <button id="term-modal-goto" class="secondary-btn" type="button">Sözlükte Aç →</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="./atlas-bundle.js"></script>
   <script src="./app.js"></script>

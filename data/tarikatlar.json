@@ -1,0 +1,172 @@
+[
+  {
+    "id": "t-01-bagdat-ekolu-sahv",
+    "name": "Bağdat Ekolü (Sahv)",
+    "founder": "Cüneyd-i Bağdâdî (ö. 910)",
+    "period": "9–10. yy",
+    "region": "Bağdat / Irak",
+    "method": "Felsefî / İrfanî",
+    "principle": "Ayıklık (sahv), temkin, Kitap ve Sünnet ölçüsüyle dengelenmiş fenâ–bekâ",
+    "reference": "er-Risâletü'l-Kuşeyriyye, el-Lüma'"
+  },
+  {
+    "id": "t-02-horasan-ekolu-melamet",
+    "name": "Horasan Ekolü (Melâmet)",
+    "founder": "Hamdûn el-Kassâr (ö. 884) & Bâyezîd-i Bistâmî (ö. 874)",
+    "period": "9–10. yy",
+    "region": "Nîşâbur / Horasan",
+    "method": "Felsefî / İrfanî",
+    "principle": "Fütüvvet, iyiliği gizleyip nefsi kınama (melâmet), aşk ve sekr tecrübesi",
+    "reference": "es-Sülemî, Risâletü'l-Melâmetiyye"
+  },
+  {
+    "id": "t-03-ekberi-irfan-ekolu",
+    "name": "Ekberî İrfan Ekolü",
+    "founder": "Muhyiddin İbnü'l-Arabî (ö. 1240) & Sadreddin Konevî (ö. 1274)",
+    "period": "13. yy+",
+    "region": "Endülüs, Şam, Anadolu",
+    "method": "Felsefî / İrfanî",
+    "principle": "Vahdet-i vücûd, a'yân-ı sâbite, hazarât-ı hams ve insan-ı kâmil metafiziği",
+    "reference": "Fusûsü'l-Hikem, el-Fütûhâtü'l-Mekkiyye"
+  },
+  {
+    "id": "t-04-kadiriyye",
+    "name": "Kâdiriyye",
+    "founder": "Abdülkâdir-i Geylânî (ö. 1166)",
+    "period": "12. yy+",
+    "region": "Bağdat, Anadolu, Afrika, Güney Asya",
+    "method": "Cehrî",
+    "principle": "En yaygın erken tarikat; zâhir–bâtın uyumu, cömertlik, güçlü toplu cehrî zikir",
+    "reference": "el-Fethu'r-Rabbânî, Müzekki'n-Nüfûs (Eşrefiyye)"
+  },
+  {
+    "id": "t-05-yeseviyye",
+    "name": "Yeseviyye",
+    "founder": "Hoca Ahmed Yesevî (ö. 1166)",
+    "period": "12. yy+",
+    "region": "Türkistan / Orta Asya",
+    "method": "Cehrî",
+    "principle": "Türkçe hikmet şiiriyle bozkır irşadı; zikr-i erre ve Anadolu irfanına kurucu kaynaklık",
+    "reference": "Dîvân-ı Hikmet"
+  },
+  {
+    "id": "t-06-rifaiyye",
+    "name": "Rifâiyye",
+    "founder": "Ahmed er-Rifâî (ö. 1182)",
+    "period": "12. yy+",
+    "region": "Irak, Suriye, Mısır, Anadolu",
+    "method": "Cehrî",
+    "principle": "Derin tevazu, merhamet, yoksullara hizmet ve yoğun vecd içeren cehrî zikir halkaları",
+    "reference": "el-Burhânü'l-Müeyyed"
+  },
+  {
+    "id": "t-07-suhreverdiyye",
+    "name": "Sühreverdiyye",
+    "founder": "Şehâbeddin Sühreverdî (ö. 1234)",
+    "period": "12–13. yy+",
+    "region": "Bağdat, İran, Güney Asya",
+    "method": "Hafî & Cehrî",
+    "principle": "Tekke âdâbı, hânkâh yönetimi ve medrese–tekke uzlaşısında kurucu sistematik",
+    "reference": "Avârifü'l-Maârif"
+  },
+  {
+    "id": "t-08-kubreviyye",
+    "name": "Kübreviyye",
+    "founder": "Necmeddin-i Kübrâ (ö. 1221)",
+    "period": "13. yy+",
+    "region": "Hârizm / Orta Asya, İran",
+    "method": "Hafî & Cehrî",
+    "principle": "Letâif, rüya/müşahede psikolojisi, renk sembolizmi ve nefs arınması disiplini",
+    "reference": "Fevâihu'l-Cemâl"
+  },
+  {
+    "id": "t-09-cistiyye",
+    "name": "Çiştiyye",
+    "founder": "Muînüddin Çiştî (ö. 1236) & Nizâmüddin Evliyâ (ö. 1325)",
+    "period": "13. yy+",
+    "region": "Güney Asya (Hindistan)",
+    "method": "Semâ & Cehrî",
+    "principle": "Siyasi iktidardan uzaklık, aşevi (lenger), merhamet ve kavvâlî (semâ) mûsikîsi",
+    "reference": "Fevâidü'l-Fuâd"
+  },
+  {
+    "id": "t-10-sazeliyye",
+    "name": "Şâzeliyye",
+    "founder": "Ebü'l-Hasan eş-Şâzelî (ö. 1258) & İbn Atâullah (ö. 1309)",
+    "period": "13. yy+",
+    "region": "Mağrib, Mısır, Suriye",
+    "method": "Hafî & Cehrî",
+    "principle": "Şükür, sade günlük yaşam, meslek sahibi olma ve Mâlikî fıkıh–irfan bütünlüğü",
+    "reference": "el-Hikemü'l-Atâiyye"
+  },
+  {
+    "id": "t-11-mevleviyye",
+    "name": "Mevleviyye",
+    "founder": "Mevlânâ Celâleddîn Rûmî (ö. 1273) & Sultan Veled (ö. 1312)",
+    "period": "13. yy+",
+    "region": "Anadolu / Osmanlı",
+    "method": "Semâ",
+    "principle": "Semâ âyini, 1001 günlük matbah çilesi, Mesnevî okuma ve yüksek sanat/mûsikî hamiliği",
+    "reference": "Mesnevî-i Ma'nevî, Dîvân-ı Kebîr"
+  },
+  {
+    "id": "t-12-bektasiyye",
+    "name": "Bektâşiyye",
+    "founder": "Hacı Bektâş-ı Velî (ö. 1271?)",
+    "period": "13. yy+",
+    "region": "Anadolu / Osmanlı, Balkanlar",
+    "method": "Semâ & Cehrî",
+    "principle": "Dört Kapı Kırk Makam, Türkçe nefes/deyiş geleneği, kırsal ve Balkan irşadı",
+    "reference": "Makâlât"
+  },
+  {
+    "id": "t-13-halvetiyye",
+    "name": "Halvetiyye",
+    "founder": "Ömer el-Halvetî (ö. 1397) & Yahyâ-yı Şirvânî (ö. 1464)",
+    "period": "14. yy+",
+    "region": "Azerbaycan, Anadolu / Osmanlı, Mısır",
+    "method": "Cehrî",
+    "principle": "Esmâ-i seb'a (nefsin yedi mertebesi), halvet (çile) eğitimi ve devrân; en çok kollu Osmanlı tarikatı",
+    "reference": "Virdü's-Settâr"
+  },
+  {
+    "id": "t-14-naksibendiyye",
+    "name": "Nakşibendiyye",
+    "founder": "Bahâeddin Nakşibend (ö. 1389) & İmâm-ı Rabbânî (ö. 1624)",
+    "period": "14. yy+",
+    "region": "Orta Asya, Güney Asya, Anadolu / Osmanlı",
+    "method": "Hafî",
+    "principle": "Sessiz (hafî) zikir, halvet der encümen (halk içinde Hak ile), 11 kelimât-ı kudsiyye ve vahdet-i şühûd",
+    "reference": "Mektûbât, Reşahât"
+  },
+  {
+    "id": "t-15-bayramiyye",
+    "name": "Bayramiyye",
+    "founder": "Hacı Bayram-ı Velî (ö. 1430)",
+    "period": "15. yy+",
+    "region": "Anadolu / Osmanlı",
+    "method": "Hafî & Cehrî",
+    "principle": "Emek, üretim, toplum içinde hizmet ve Melâmî-Bayramî kolunda unvandan kaçınma",
+    "reference": "Hacı Bayram ilâhileri, Müzekki çevresi"
+  },
+  {
+    "id": "t-16-celvetiyye",
+    "name": "Celvetiyye",
+    "founder": "Üftâde (ö. 1580) & Aziz Mahmud Hüdâyî (ö. 1628)",
+    "period": "16. yy+",
+    "region": "Anadolu / Osmanlı",
+    "method": "Cehrî",
+    "principle": "Halvetten celvete (halkın içine dönüş), nefs terbiyesinde hizmet ve Rûhu'l-Beyân tefsir mirası",
+    "reference": "Hüdâyî Dîvânı, Rûhu'l-Beyân"
+  },
+  {
+    "id": "t-17-ticaniyye",
+    "name": "Tîcâniyye",
+    "founder": "Ahmed et-Tîcânî (ö. 1815)",
+    "period": "18–19. yy+",
+    "region": "Mağrib, Batı Afrika",
+    "method": "Hafî & Cehrî",
+    "principle": "Düzenli vird ve salavât disiplini, medrese ağı ve Batı Afrika'da geniş toplumsal yayılım",
+    "reference": "Cevâhirü'l-Meânî"
+  }
+]

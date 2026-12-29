@@ -32,6 +32,9 @@ jobs:
       - name: Run repository integrity validator
         run: python scripts/validate_repo.py
 
+      - name: Run atlas unit tests
+        run: python -m unittest discover -s scripts -p "test_*.py" -v
+
       - name: Check web atlas JavaScript syntax
         run: |
           node --check site/app.js

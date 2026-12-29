@@ -93,271 +93,306 @@
   {
     "id": "r-14",
     "section": "Nazarî İrfan ve Klasik Edebiyat",
+    "author": "İbn Atâullah el-İskenderî",
+    "title": "İbn Atâullah el-İskenderî",
+    "raw": "İbn Atâullah el-İskenderî (ö. 1309), el-Hikemü'l-Atâiyye (Şâzelî hikmet aforizmaları klasiği)."
+  },
+  {
+    "id": "r-15",
+    "section": "Nazarî İrfan ve Klasik Edebiyat",
     "author": "Yunus Emre",
     "title": "Yunus Emre",
     "raw": "Yunus Emre (ö. 1320?), Dîvân ve Risâletü'n-Nushiyye."
   },
   {
-    "id": "r-15",
+    "id": "r-16",
     "section": "Nazarî İrfan ve Klasik Edebiyat",
     "author": "Dâvûd-ı Kayserî",
     "title": "Dâvûd-ı Kayserî",
     "raw": "Dâvûd-ı Kayserî (ö. 1350), Mukaddime (Matlau Husûsi'l-Kilem)."
   },
   {
-    "id": "r-16",
+    "id": "r-17",
     "section": "Nazarî İrfan ve Klasik Edebiyat",
     "author": "Eşrefoğlu Rûmî",
     "title": "Eşrefoğlu Rûmî",
     "raw": "Eşrefoğlu Rûmî (ö. 1469), Müzekki'n-Nüfûs (Anadolu Türkçesinde nefs terbiyesi klasiği)."
   },
   {
-    "id": "r-17",
+    "id": "r-18",
     "section": "Nazarî İrfan ve Klasik Edebiyat",
     "author": "Abdurrahman Câmî",
     "title": "Abdurrahman Câmî",
     "raw": "Abdurrahman Câmî (ö. 1492), Nefahâtü'l-Üns."
   },
   {
-    "id": "r-18",
+    "id": "r-19",
     "section": "Nazarî İrfan ve Klasik Edebiyat",
     "author": "Âişe el-Bâûniyye",
     "title": "Âişe el-Bâûniyye",
     "raw": "Âişe el-Bâûniyye (ö. 1517), el-Müntehab fî Usûli'r-Rüteb."
   },
   {
-    "id": "r-19",
+    "id": "r-20",
     "section": "Nazarî İrfan ve Klasik Edebiyat",
     "author": "İmâm-ı Rabbânî Ahmed Sirhindî",
     "title": "İmâm-ı Rabbânî Ahmed Sirhindî",
     "raw": "İmâm-ı Rabbânî Ahmed Sirhindî (ö. 1624), Mektûbât."
   },
   {
-    "id": "r-20",
+    "id": "r-21",
     "section": "Nazarî İrfan ve Klasik Edebiyat",
     "author": "Niyâzî-i Mısrî",
     "title": "Niyâzî-i Mısrî",
     "raw": "Niyâzî-i Mısrî (ö. 1694), Dîvân."
   },
   {
-    "id": "r-21",
+    "id": "r-22",
     "section": "Nazarî İrfan ve Klasik Edebiyat",
     "author": "İsmail Hakkı Bursevî",
     "title": "İsmail Hakkı Bursevî",
     "raw": "İsmail Hakkı Bursevî (ö. 1725), Rûhu'l-Beyân (işârî tefsir)."
   },
   {
-    "id": "r-22",
+    "id": "r-23",
     "section": "Nazarî İrfan ve Klasik Edebiyat",
     "author": "Şeyh Gâlib",
     "title": "Şeyh Gâlib",
     "raw": "Şeyh Gâlib (ö. 1799), Hüsn ü Aşk."
   },
   {
-    "id": "r-23",
+    "id": "r-24",
+    "section": "Nazarî İrfan ve Klasik Edebiyat",
+    "author": "Emîr Abdülkâdir el-Cezâirî",
+    "title": "Emîr Abdülkâdir el-Cezâirî",
+    "raw": "Emîr Abdülkâdir el-Cezâirî (ö. 1883), Kitâbü'l-Mevâkıf (Ekberî irfanın 19. yüzyıldaki derin şerhi)."
+  },
+  {
+    "id": "r-25",
     "section": "Türkçe Akademik Literatür",
     "author": "Mustafa Kara",
     "title": "Mustafa Kara",
     "raw": "Mustafa Kara, Tasavvuf ve Tarikatlar Tarihi, Dergâh Yayınları."
   },
   {
-    "id": "r-24",
+    "id": "r-26",
     "section": "Türkçe Akademik Literatür",
     "author": "Mustafa Kara",
     "title": "Mustafa Kara",
     "raw": "Mustafa Kara, Metinlerle Günümüz Tasavvuf Hareketleri, Dergâh Yayınları."
   },
   {
-    "id": "r-25",
+    "id": "r-27",
     "section": "Türkçe Akademik Literatür",
     "author": "Süleyman Uludağ",
     "title": "Süleyman Uludağ",
     "raw": "Süleyman Uludağ, Tasavvuf Terimleri Sözlüğü, Kabalcı Yayıncılık."
   },
   {
-    "id": "r-26",
+    "id": "r-28",
     "section": "Türkçe Akademik Literatür",
     "author": "Süleyman Uludağ",
     "title": "Süleyman Uludağ",
     "raw": "Süleyman Uludağ, İslâm Düşüncesinin Yapısı, Dergâh Yayınları."
   },
   {
-    "id": "r-27",
+    "id": "r-29",
     "section": "Türkçe Akademik Literatür",
     "author": "Ahmet Yaşar Ocak",
     "title": "Ahmet Yaşar Ocak",
     "raw": "Ahmet Yaşar Ocak, Osmanlı Toplumunda Zındıklar ve Mülhidler ve Alevî ve Bektaşî İnançlarının İslâm Öncesi Temelleri (tarihsel-sosyolojik analizler)."
   },
   {
-    "id": "r-28",
+    "id": "r-30",
     "section": "Türkçe Akademik Literatür",
     "author": "Ekrem Demirli",
     "title": "Ekrem Demirli",
     "raw": "Ekrem Demirli, Sadreddin Konevî'de Bilgi ve Varlık ve İslâm Metafiziğinde Tanrı ve İnsan, Kabalcı / İz Yayıncılık."
   },
   {
-    "id": "r-29",
+    "id": "r-31",
     "section": "Türkçe Akademik Literatür",
     "author": "Mahmud Erol Kılıç",
     "title": "Mahmud Erol Kılıç",
     "raw": "Mahmud Erol Kılıç, Sûfî ve Şiir ve Anadolu Tasavvuf Tarihine Giriş, Sufi Kitap."
   },
   {
-    "id": "r-30",
+    "id": "r-32",
     "section": "Türkçe Akademik Literatür",
     "author": "Cemal Kurnaz – Mustafa Tatçı",
     "title": "Cemal Kurnaz – Mustafa Tatçı",
     "raw": "Cemal Kurnaz – Mustafa Tatçı, Yunus Emre Dîvânı incelemeleri ve kritik metin çalışmaları."
   },
   {
-    "id": "r-31",
+    "id": "r-33",
     "section": "Türkçe Akademik Literatür",
     "author": "Abdülbâki Gölpınarlı",
     "title": "Abdülbâki Gölpınarlı",
     "raw": "Abdülbâki Gölpınarlı, Mevlânâ Celâleddin ve Melâmîlik ve Melâmîler."
   },
   {
-    "id": "r-32",
+    "id": "r-34",
     "section": "Türkçe Akademik Literatür",
     "author": "Reşat Öngören",
     "title": "Reşat Öngören",
     "raw": "Reşat Öngören, Osmanlılar'da Tasavvuf: Anadolu'da Sûfîler, Devlet ve Ulemâ (XVI. Yüzyıl), İz Yayıncılık."
   },
   {
-    "id": "r-33",
+    "id": "r-35",
     "section": "Türkçe Akademik Literatür",
     "author": "Mustafa Aşkar",
     "title": "Mustafa Aşkar",
     "raw": "Mustafa Aşkar, Niyâzî-i Mısrî ve Tasavvuf Anlayışı ve Tasavvuf Tarihi Literatürü."
   },
   {
-    "id": "r-34",
+    "id": "r-36",
     "section": "Türkçe Akademik Literatür",
     "author": "Semih Ceyhan",
     "title": "Semih Ceyhan",
     "raw": "Semih Ceyhan, Türkiye'de Tarikatlar: Tarih ve Kültür (ed.), İSAM Yayınları."
   },
   {
-    "id": "r-35",
+    "id": "r-37",
     "section": "Türkçe Akademik Literatür",
     "author": "Ömer Lütfi Barkan",
     "title": "Ömer Lütfi Barkan",
     "raw": "Ömer Lütfi Barkan, \"Osmanlı İmparatorluğunda Bir İskân ve Kolonizasyon Metodu Olarak Vakıflar ve Temlikler I: İstila Devirlerinin Kolonizatör Türk Dervişleri ve Zaviyeler\", Vakıflar Dergisi (1942)."
   },
   {
-    "id": "r-36",
+    "id": "r-38",
     "section": "Türkçe Akademik Literatür",
     "author": "TDV İslâm Ansiklopedisi",
     "title": "TDV İslâm Ansiklopedisi",
     "raw": "TDV İslâm Ansiklopedisi, ilgili maddeler (Tasavvuf, Zühd, Sûfî, Tarikat, Vahdet-i Vücûd, Melâmetiyye, Tekke)."
   },
   {
-    "id": "r-37",
+    "id": "r-39",
     "section": "Uluslararası Akademik Çalışmalar",
     "author": "Annemarie Schimmel",
     "title": "Annemarie Schimmel",
     "raw": "Annemarie Schimmel, Mystical Dimensions of Islam (Türkçesi: İslam'ın Mistik Boyutları, Kabalcı)."
   },
   {
-    "id": "r-38",
+    "id": "r-40",
     "section": "Uluslararası Akademik Çalışmalar",
     "author": "William C. Chittick",
     "title": "William C. Chittick",
     "raw": "William C. Chittick, The Sufi Path of Knowledge ve The Self-Disclosure of God (İbnü'l-Arabî üzerine)."
   },
   {
-    "id": "r-39",
+    "id": "r-41",
     "section": "Uluslararası Akademik Çalışmalar",
     "author": "Alexander Knysh",
     "title": "Alexander Knysh",
     "raw": "Alexander Knysh, Islamic Mysticism: A Short History ve Sufism: A New History of Islamic Mysticism."
   },
   {
-    "id": "r-40",
+    "id": "r-42",
     "section": "Uluslararası Akademik Çalışmalar",
     "author": "Louis Massignon",
     "title": "Louis Massignon",
     "raw": "Louis Massignon, The Passion of al-Hallāj."
   },
   {
-    "id": "r-41",
+    "id": "r-43",
     "section": "Uluslararası Akademik Çalışmalar",
     "author": "Henry Corbin",
     "title": "Henry Corbin",
     "raw": "Henry Corbin, Alone with the Alone: Creative Imagination in the Sūfism of Ibn 'Arabī."
   },
   {
-    "id": "r-42",
+    "id": "r-44",
     "section": "Uluslararası Akademik Çalışmalar",
     "author": "Marshall G. S. Hodgson",
     "title": "Marshall G. S. Hodgson",
     "raw": "Marshall G. S. Hodgson, The Venture of Islam (tasavvufun İslam medeniyeti içindeki yapısal rolü)."
   },
   {
-    "id": "r-43",
+    "id": "r-45",
     "section": "Uluslararası Akademik Çalışmalar",
     "author": "Ahmet T. Karamustafa",
     "title": "Ahmet T. Karamustafa",
     "raw": "Ahmet T. Karamustafa, Sufism: The Formative Period (Türkçesi: Tasavvufun Oluşumu, İstanbul Bilgi Üniversitesi Yayınları)."
   },
   {
-    "id": "r-44",
+    "id": "r-46",
     "section": "Uluslararası Akademik Çalışmalar",
     "author": "Rkia Elaroui Cornell",
     "title": "Rkia Elaroui Cornell",
     "raw": "Rkia Elaroui Cornell, Early Sufi Women (es-Sülemî'nin Zikru'n-Nisve kritik neşir ve çevirisi)."
   },
   {
-    "id": "r-45",
+    "id": "r-47",
     "section": "Uluslararası Akademik Çalışmalar",
     "author": "Carl W. Ernst",
     "title": "Carl W. Ernst",
     "raw": "Carl W. Ernst, Sufism: An Introduction to the Mystical Tradition of Islam."
   },
   {
-    "id": "r-46",
+    "id": "r-48",
+    "section": "Uluslararası Akademik Çalışmalar",
+    "author": "Carl W. Ernst",
+    "title": "Carl W. Ernst",
+    "raw": "Carl W. Ernst & Bruce B. Lawrence, Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond."
+  },
+  {
+    "id": "r-49",
+    "section": "Uluslararası Akademik Çalışmalar",
+    "author": "Nile Green",
+    "title": "Nile Green",
+    "raw": "Nile Green, Sufism: A Global History (küresel tasavvuf coğrafyaları ve toplumsal tarih)."
+  },
+  {
+    "id": "r-50",
+    "section": "Uluslararası Akademik Çalışmalar",
+    "author": "Vincent J. Cornell",
+    "title": "Vincent J. Cornell",
+    "raw": "Vincent J. Cornell, Realm of the Saint: Power and Authority in Moroccan Sufism."
+  },
+  {
+    "id": "r-51",
     "section": "Uluslararası Akademik Çalışmalar",
     "author": "Shahzad Bashir",
     "title": "Shahzad Bashir",
     "raw": "Shahzad Bashir, Sufi Bodies: Religion and Society in Medieval Islam."
   },
   {
-    "id": "r-47",
+    "id": "r-52",
     "section": "Modernite, Psikoloji, Ekoloji ve Yapay Zeka Bağlantılı Kaynaklar",
     "author": "Seyyed Hossein Nasr",
     "title": "Seyyed Hossein Nasr",
     "raw": "Seyyed Hossein Nasr, Man and Nature: The Spiritual Crisis in Modern Man (Türkçesi: İnsan ve Tabiat)."
   },
   {
-    "id": "r-48",
+    "id": "r-53",
     "section": "Modernite, Psikoloji, Ekoloji ve Yapay Zeka Bağlantılı Kaynaklar",
     "author": "Muhammed İkbal",
     "title": "Muhammed İkbal",
     "raw": "Muhammed İkbal, The Reconstruction of Religious Thought in Islam (Türkçesi: İslam'da Dini Düşüncenin Yeniden Doğuşu)."
   },
   {
-    "id": "r-49",
+    "id": "r-54",
     "section": "Modernite, Psikoloji, Ekoloji ve Yapay Zeka Bağlantılı Kaynaklar",
     "author": "Malik Badri",
     "title": "Malik Badri",
     "raw": "Malik Badri, Contemplation: An Islamic Psychospiritual Study (Türkçesi: Tefekkür)."
   },
   {
-    "id": "r-50",
+    "id": "r-55",
     "section": "Modernite, Psikoloji, Ekoloji ve Yapay Zeka Bağlantılı Kaynaklar",
     "author": "Abdallah Rothman",
     "title": "Abdallah Rothman",
     "raw": "Abdallah Rothman, Developing a Model of Islamic Psychology and Psychotherapy."
   },
   {
-    "id": "r-51",
+    "id": "r-56",
     "section": "Modernite, Psikoloji, Ekoloji ve Yapay Zeka Bağlantılı Kaynaklar",
     "author": "Martin Lings",
     "title": "Martin Lings",
     "raw": "Martin Lings, What is Sufism? (Türkçesi: Tasavvuf Nedir?)."
   },
   {
-    "id": "r-52",
+    "id": "r-57",
     "section": "Modernite, Psikoloji, Ekoloji ve Yapay Zeka Bağlantılı Kaynaklar",
     "author": "Omid Safi",
     "title": "Omid Safi",

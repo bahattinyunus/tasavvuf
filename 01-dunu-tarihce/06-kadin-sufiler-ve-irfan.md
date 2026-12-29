@@ -1,6 +1,6 @@
 # Kadın Sûfîler ve İrfan Geleneği: Zühdden Akademik Mirasa
 
-> [← Anadolu ve Osmanlı İrfanı ve Sanat](./05-anadolu-osmanli-irfani-ve-sanat.md) · [Ana Sayfa](../README.md) · [Sonraki: Modern Dönem →](../02-bugunu-modern-donem/01-reform-ve-tasfiye-tartismalari.md)
+> [← Anadolu ve Osmanlı İrfanı ve Sanat](./05-anadolu-osmanli-irfani-ve-sanat.md) · [Ana Sayfa](../README.md) · [Sonraki: Küresel Tasavvuf Coğrafyaları →](./07-kuresel-cografyalar-magrib-afrika-guney-asya.md)
 
 Tasavvuf tarihi çoğu zaman yalnızca erkek sûfîler ve erkek postnişinler üzerinden anlatılsa da, erken zühd çağından Osmanlı ve modern döneme dek **kadın âbideler, mütefekkirler, şairler ve irfan rehberleri** bu geleneğin kurucu damarlarından birini oluşturmuştur. Hatta tasavvuf tarihinin en belirleyici dönüşümlerinden biri olan *"korku merkezli zühdden ilahi aşk merkezli tasavvufa geçiş"*, doğrudan **Râbia el-Adeviyye**'nin (ö. 801) adıyla anılır.
 

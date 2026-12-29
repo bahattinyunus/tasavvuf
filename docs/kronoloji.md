@@ -1,6 +1,6 @@
 # Tasavvuf Kronolojisi (7. Yüzyıldan 21. Yüzyıla ve Ötesine)
 
-> [← Ana Sayfa](../README.md) · [Kavram Sözlüğü](./kavram-sozlugu.md) · [Kaynakça](./kaynakca.md) · [Okuma Rehberi](./okuma-rehberi.md)
+> [← Ana Sayfa](../README.md) · [Ekoller & Tarikatlar](./ekoller-ve-tarikatlar.md) · [Kavram Sözlüğü](./kavram-sozlugu.md) · [Kaynakça](./kaynakca.md) · [Okuma Rehberi](./okuma-rehberi.md)
 
 Aşağıdaki kronoloji, tasavvufun zühd çekirdeğinden klasik tedvine, kurumsal tarikatlaşmadan modernite ve dijital çağa uzanan başlıca kırılma noktalarını özetler. *(Tarihler Milâdî takvime göredir; kesin olmayan vefat yılları `?` ile işaretlenmiştir.)*
 
@@ -45,14 +45,18 @@ Aşağıdaki kronoloji, tasavvufun zühd çekirdeğinden klasik tedvine, kurumsa
 | ö. 1166 | **Abdülkâdir-i Geylânî** & **Ahmed Yesevî** | Kâdiriyye ve Türkistan'da Türkçe irşad geleneği (Yeseviyye) |
 | ö. 1182 | **Ahmed er-Rifâî** | Rifâiyye tarikatının kuruluşu |
 | ö. 1191 | **Sühreverdî el-Maktûl** | *Hikmetü'l-İşrâk* ile İşrâkî felsefenin doğuşu |
+| ö. 1198 | **Ebû Medyen el-Mağribî** | Kuzey Afrika ve Endülüs tasavvufunun kurucu kutbu; Şâzeliyye ve İbnü'l-Arabî üzerindeki büyük etkisi |
 | ö. 1221 | **Ferîdüddin Attâr** & **Necmeddin-i Kübrâ** | *Mantıku't-Tayr* edebî zirvesi ve Kübreviyye ekolü |
 | ö. 1234 | **Şehâbeddin Sühreverdî** | *Avârifü'l-Maârif* — tekke âdâbının klasik anayasası |
+| ö. 1236 | **Muînüddin Çiştî** | Hindistan'da (Ecmîr) Çiştiyye tarikatının kurucusu; aşevi (*lenger*) ve merhamet geleneği |
 | ö. 1240 | **Muhyiddin İbnü'l-Arabî** | *Fusûsü'l-Hikem* ve *el-Fütûhât* ile *vahdet-i vücûd* / Ekberî metafizik |
 | ö. 1258 | **Ebü'l-Hasan eş-Şâzelî** | Mağrib ve Mısır merkezli Şâzeliyye tarikatı |
 | ö. 1271? | **Hacı Bektâş-ı Velî** | Anadolu ve Balkanlar'da Horasan erenleri mirası, Türkçe irşad ve Bektâşiyye |
 | ö. 1273 | **Mevlânâ Celâleddîn Rûmî** | *Mesnevî* ve *Dîvân-ı Kebîr*; Mevleviyye'nin doğuşu |
 | ö. 1274 | **Sadreddin Konevî** | Ekberî irfanın mantık ve felsefe diliyle sistemleştirilmesi |
+| ö. 1309 | **İbn Atâullah el-İskenderî** | *el-Hikemü'l-Atâiyye* ile Şâzelî irfanının aforizmik zirvesi |
 | ö. 1320? | **Yunus Emre** | Duru Anadolu Türkçesiyle yüksek irfanın halk diline taşınması |
+| ö. 1325 | **Nizâmüddin Evliyâ** & **Emîr Hüsrev** | Delhi'de Çiştiyye'nin olgunlaşması ve Güney Asya tasavvuf mûsikîsi/edebiyatı |
 | ö. 1328 | **İbn Teymiyye** | *Vahdet-i vücûd* eleştirisi; sonraki Selefi okumalar için temel referans |
 | ö. 1350 | **Dâvûd-ı Kayserî** | Ekberî irfanın ilk Osmanlı medresesine (İznik) girişi |
 | ö. 1389 | **Bahâeddin Nakşibend** | *Hafî* zikir ve *halvet der encümen* ilkesiyle Nakşibendiyye |
@@ -74,8 +78,11 @@ Aşağıdaki kronoloji, tasavvufun zühd çekirdeğinden klasik tedvine, kurumsa
 | ö. 1725 | **İsmail Hakkı Bursevî** | *Rûhu'l-Beyân* işârî tefsiri ve ansiklopedik irfan külliyatı |
 | ö. 1762 | **Şah Veliyyullah ed-Dihlevî** | Neo-Sufizm / içsel ihya ve uzlaştırma arayışı |
 | ö. 1799 | **Şeyh Gâlib** | Galata Mevlevîhânesi postnişini; *Hüsn ü Aşk* ile divan şiirinin son zirvesi |
+| ö. 1815 | **Ahmed et-Tîcânî** | Fas merkezli Tîcâniyye tarikatının kuruluşu ve Batı Afrika'ya yayılışı |
 | ö. 1827 | **Mevlânâ Hâlid-i Bağdâdî** | Nakşibendiyye–Hâlidiyye koluyla 19. yüzyılda geniş yenilenme ağı |
 | 1866 | **Meclis-i Meşâyıh'ın Kuruluşu** | Osmanlı'da tekkelerin merkezî idari denetim ve ıslah girişimi |
+| ö. 1883 | **Emîr Abdülkâdir el-Cezâirî** | Cezayir direniş önderi ve *Kitâbü'l-Mevâkıf* ile Ekberî irfanın modern eşikteki büyük şârihi |
+| ö. 1927 | **Şeyh Amadou Bamba** | Senegal'de emek ahlakı ve şiddetsiz direniş temelli Mürîdiyye hareketinin kurucusu |
 | 19–20. yy | **Efgânî, Abduh, Reşîd Rızâ, Muhammed İkbal** | İslam dünyasında modernleşme, pasifizm eleştirisi ve tasavvufu yeniden okuma dalgaları |
 | 1925 | **677 Sayılı Kanun (Türkiye)** | Tekke, zâviye ve türbelerin kapatılması; mirasın akademi, vakıf ve yayıncılığa taşınması |
 | ö. 1993 | **Semiha Ayverdi** | Anadolu–Osmanlı tasavvuf ve şehir kültürünü modern Türk edebiyatında yaşatan mütefekkir |

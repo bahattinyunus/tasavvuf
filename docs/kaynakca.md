@@ -1,6 +1,6 @@
 # Klasik ve Akademik Kaynakça
 
-> [← Ana Sayfa](../README.md) · [Kronoloji](./kronoloji.md) · [Kavram Sözlüğü](./kavram-sozlugu.md) · [Okuma Rehberi](./okuma-rehberi.md)
+> [← Ana Sayfa](../README.md) · [Kronoloji](./kronoloji.md) · [Ekoller & Tarikatlar](./ekoller-ve-tarikatlar.md) · [Kavram Sözlüğü](./kavram-sozlugu.md) · [Okuma Rehberi](./okuma-rehberi.md)
 
 Bu kaynakça, `tasavvuf` araştırmalarında başvurulan temel klasik eserler ile modern Türkçe ve uluslararası akademik literatürü kategorize edilmiş hâlde sunar.
 
@@ -24,6 +24,7 @@ Bu kaynakça, `tasavvuf` araştırmalarında başvurulan temel klasik eserler il
 - **Sadreddin Konevî** (ö. 1274), *Miftâhu'l-Gayb* ve *İ'câzü'l-Beyân fî Tefsîri Ümmi'l-Kur'ân* (Fâtiha Tefsiri).
 - **Ferîdüddin Attâr** (ö. 1221), *Mantıku't-Tayr* ve *Tezkiretü'l-Evliyâ*.
 - **Mevlânâ Celâleddîn Rûmî** (ö. 1273), *Mesnevî-i Ma'nevî*, *Dîvân-ı Kebîr* ve *Fîhi Mâ Fîh*.
+- **İbn Atâullah el-İskenderî** (ö. 1309), *el-Hikemü'l-Atâiyye* (Şâzelî hikmet aforizmaları klasiği).
 - **Yunus Emre** (ö. 1320?), *Dîvân* ve *Risâletü'n-Nushiyye*.
 - **Dâvûd-ı Kayserî** (ö. 1350), *Mukaddime* (*Matlau Husûsi'l-Kilem*).
 - **Eşrefoğlu Rûmî** (ö. 1469), *Müzekki'n-Nüfûs* (Anadolu Türkçesinde nefs terbiyesi klasiği).
@@ -33,6 +34,7 @@ Bu kaynakça, `tasavvuf` araştırmalarında başvurulan temel klasik eserler il
 - **Niyâzî-i Mısrî** (ö. 1694), *Dîvân*.
 - **İsmail Hakkı Bursevî** (ö. 1725), *Rûhu'l-Beyân* (işârî tefsir).
 - **Şeyh Gâlib** (ö. 1799), *Hüsn ü Aşk*.
+- **Emîr Abdülkâdir el-Cezâirî** (ö. 1883), *Kitâbü'l-Mevâkıf* (Ekberî irfanın 19. yüzyıldaki derin şerhi).
 
 ## 3. Türkçe Akademik Literatür
 
@@ -62,6 +64,9 @@ Bu kaynakça, `tasavvuf` araştırmalarında başvurulan temel klasik eserler il
 - **Ahmet T. Karamustafa**, *Sufism: The Formative Period* (Türkçesi: *Tasavvufun Oluşumu*, İstanbul Bilgi Üniversitesi Yayınları).
 - **Rkia Elaroui Cornell**, *Early Sufi Women* (es-Sülemî'nin *Zikru'n-Nisve* kritik neşir ve çevirisi).
 - **Carl W. Ernst**, *Sufism: An Introduction to the Mystical Tradition of Islam*.
+- **Carl W. Ernst** & **Bruce B. Lawrence**, *Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond*.
+- **Nile Green**, *Sufism: A Global History* (küresel tasavvuf coğrafyaları ve toplumsal tarih).
+- **Vincent J. Cornell**, *Realm of the Saint: Power and Authority in Moroccan Sufism*.
 - **Shahzad Bashir**, *Sufi Bodies: Religion and Society in Medieval Islam*.
 
 ## 5. Modernite, Psikoloji, Ekoloji ve Yapay Zeka Bağlantılı Kaynaklar

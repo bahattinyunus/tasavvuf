@@ -7,6 +7,7 @@ Reads the repository's Markdown files as the single source of truth and writes:
   - data/kaynakca.json
   - data/apokrif-vakalar.json
   - data/okuma-rehberi.json
+  - data/tarikatlar.json
   - data/bolumler.json
   - site/atlas-bundle.js
 
@@ -313,6 +314,48 @@ def parse_okuma_rehberi() -> list[dict[str, Any]]:
     return items
 
 
+def parse_tarikatlar() -> list[dict[str, Any]]:
+    path = ROOT / "docs" / "ekoller-ve-tarikatlar.md"
+    if not path.exists():
+        return []
+    text = read_text(path)
+    items: list[dict[str, Any]] = []
+    in_section = False
+    in_table = False
+
+    for line in text.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("## 1."):
+            in_section = True
+            continue
+        if in_section and stripped.startswith("## "):
+            break
+        if in_section and stripped.startswith("|") and stripped.endswith("|"):
+            if not in_table:
+                in_table = True
+                continue
+            if is_separator_row(stripped):
+                continue
+            cells = split_table_row(stripped)
+            if len(cells) >= 7:
+                name_val = strip_md(cells[0])
+                items.append(
+                    {
+                        "id": f"t-{len(items) + 1:02d}-{turkish_slug(name_val)[:28]}",
+                        "name": name_val,
+                        "founder": strip_md(cells[1]),
+                        "period": strip_md(cells[2]),
+                        "region": strip_md(cells[3]),
+                        "method": strip_md(cells[4]),
+                        "principle": strip_md(cells[5]),
+                        "reference": strip_md(cells[6]),
+                    }
+                )
+        else:
+            in_table = False
+    return items
+
+
 def extract_summary(markdown: str) -> str:
     for block in re.split(r"\n{2,}", markdown):
         b = block.strip()
@@ -325,9 +368,46 @@ def extract_summary(markdown: str) -> str:
     return ""
 
 
-def parse_bolumler() -> tuple[list[dict[str, Any]], dict[str, str]]:
+def normalize_for_match(text: str) -> str:
+    return (
+        strip_md(text)
+        .lower()
+        .replace("â", "a")
+        .replace("î", "i")
+        .replace("û", "u")
+        .replace("'", "")
+        .replace("’", "")
+    )
+
+
+def find_related_terms(text: str, kavramlar: list[dict[str, Any]], limit: int = 14) -> list[str]:
+    norm_body = normalize_for_match(text)
+    matched: list[tuple[int, str]] = []
+    for item in kavramlar:
+        primary = re.split(r"\s*[/–(]\s*", item["term"])[0].strip()
+        primary = re.sub(r"\s+ve\s+.*$", "", primary).strip()
+        needle = normalize_for_match(primary)
+        if len(needle) < 4:
+            continue
+        m = re.search(rf"(?<![a-zçğıöşü]){re.escape(needle)}(?![a-zçğıöşü])", norm_body)
+        if m:
+            matched.append((m.start(), item["id"]))
+    matched.sort(key=lambda pair: pair[0])
+    seen: set[str] = set()
+    ordered: list[str] = []
+    for _, term_id in matched:
+        if term_id not in seen:
+            seen.add(term_id)
+            ordered.append(term_id)
+        if len(ordered) >= limit:
+            break
+    return ordered
+
+
+def parse_bolumler(kavramlar: list[dict[str, Any]] | None = None) -> tuple[list[dict[str, Any]], dict[str, str]]:
     meta_list: list[dict[str, Any]] = []
     bodies: dict[str, str] = {}
+    glossary = kavramlar or []
 
     for module_dir, module_title in MODULE_SPECS:
         folder = ROOT / module_dir
@@ -339,14 +419,36 @@ def parse_bolumler() -> tuple[list[dict[str, Any]], dict[str, str]]:
             lines = text.splitlines()
             title = md_path.stem
             headings: list[str] = []
+            toc: list[dict[str, Any]] = []
+            slug_counts: dict[str, int] = {}
+            in_code = False
             for line in lines:
+                stripped = line.strip()
+                if stripped.startswith("```"):
+                    in_code = not in_code
+                    continue
+                if in_code:
+                    continue
                 if line.startswith("# ") and title == md_path.stem:
                     title = strip_md(line[2:])
-                elif line.startswith("## "):
-                    headings.append(strip_md(line[3:]))
+                elif line.startswith("## ") or line.startswith("### "):
+                    level = 2 if line.startswith("## ") else 3
+                    h_text = strip_md(line[level + 1 :])
+                    if level == 2:
+                        headings.append(h_text)
+                    base_slug = turkish_slug(h_text)
+                    count = slug_counts.get(base_slug, 0)
+                    slug_counts[base_slug] = count + 1
+                    hid = base_slug if count == 0 else f"{base_slug}-{count}"
+                    toc.append({"level": level, "title": h_text, "id": hid})
             word_count = len(re.findall(r"\S+", strip_md(text)))
             reading_minutes = max(1, round(word_count / 190))
             chapter_id = rel_path.replace("/", "__").replace(".md", "")
+            related_terms = (
+                []
+                if rel_path == "docs/kavram-sozlugu.md"
+                else find_related_terms(text, glossary)
+            )
             meta_list.append(
                 {
                     "id": chapter_id,
@@ -358,6 +460,8 @@ def parse_bolumler() -> tuple[list[dict[str, Any]], dict[str, str]]:
                     "word_count": word_count,
                     "reading_minutes": reading_minutes,
                     "headings": headings,
+                    "toc": toc,
+                    "related_terms": related_terms,
                 }
             )
             bodies[chapter_id] = text
@@ -375,7 +479,8 @@ def build_outputs() -> dict[Path, str]:
     kaynakca = parse_kaynakca()
     apokrif = parse_apokrif()
     okuma = parse_okuma_rehberi()
-    bolumler, bodies = parse_bolumler()
+    tarikatlar = parse_tarikatlar()
+    bolumler, bodies = parse_bolumler(kavramlar)
 
     bundle_payload = {
         "repo": {
@@ -389,6 +494,7 @@ def build_outputs() -> dict[Path, str]:
         "kaynakca": kaynakca,
         "apokrif": apokrif,
         "okuma": okuma,
+        "tarikatlar": tarikatlar,
         "bolumler": bolumler,
         "markdown": bodies,
     }
@@ -404,6 +510,7 @@ def build_outputs() -> dict[Path, str]:
         DATA_DIR / "kaynakca.json": render_json(kaynakca),
         DATA_DIR / "apokrif-vakalar.json": render_json(apokrif),
         DATA_DIR / "okuma-rehberi.json": render_json(okuma),
+        DATA_DIR / "tarikatlar.json": render_json(tarikatlar),
         DATA_DIR / "bolumler.json": render_json(bolumler),
         SITE_DIR / "atlas-bundle.js": bundle_js,
     }

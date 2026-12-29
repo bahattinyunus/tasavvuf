@@ -50,6 +50,20 @@
   },
   {
     "id": "v-08",
+    "quote": "\"Ben gizli bir hazine idim, bilinmeyi sevdim...\" (Kenz-i Mahfî)",
+    "attributed_to": "Hadis-i Kudsî / İbnü'l-Arabî Geleneği",
+    "verdict": "Menkıbe / Şerh Geleneği",
+    "finding": "İbn Hacer, Sehâvî ve Aliyyü'l-Kârî gibi hadis âlimleri senedinin sahih olmadığını belirtir; ancak irfanî şerh geleneğinde yaratılışın hikmetini anlatan bir mana/keşf motifi olarak yaygın biçimde yorumlanmıştır."
+  },
+  {
+    "id": "v-09",
+    "quote": "\"Aklını bırak, kalbine bak; tasavvufta akıl işe yaramaz\"",
+    "attributed_to": "Mevlânâ / Genel Tasavvuf",
+    "verdict": "Bağlam Kayması",
+    "finding": "Klasik tasavvufta reddedilen şey akl-ı küllî veya sağlam muhakeme değil, kibirli ve indirgemeci akl-ı cüz'îdir; Gazzâlî ve Konevî akıl ile irfanı birbirini tamamlayan mertebeler olarak görür."
+  },
+  {
+    "id": "v-10",
     "quote": "\"Bizim bu yolumuz Kitap ve Sünnet ile kayıtlıdır...\"",
     "attributed_to": "Cüneyd-i Bağdâdî",
     "verdict": "Doğrulanmış",

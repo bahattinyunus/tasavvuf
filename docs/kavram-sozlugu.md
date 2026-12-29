@@ -1,10 +1,10 @@
 # Tasavvuf Kavramlar Sözlüğü (Temel Istılahlar)
 
-> [← Ana Sayfa](../README.md) · [Kronoloji](./kronoloji.md) · [Kaynakça](./kaynakca.md) · [Okuma Rehberi](./okuma-rehberi.md)
+> [← Ana Sayfa](../README.md) · [Kronoloji](./kronoloji.md) · [Ekoller & Tarikatlar](./ekoller-ve-tarikatlar.md) · [Kaynakça](./kaynakca.md) · [Okuma Rehberi](./okuma-rehberi.md)
 
 Tasavvuf literatüründe sıkça kullanılan temel kavramların kısa, açık ve dönem duyarlılığını gözeten alfabetik başvuru sözlüğüdür. Her kavram; `Nefs & Ahlak`, `Hâl & Makam`, `Ontoloji & İrfan`, `Tarikat & Âdâb` veya `Epistemoloji & Usûl` kategorisiyle etiketlenmiştir.
 
-**Hızlı Atlama:** A · B · C · Ç · F · G · H · İ · K · L · M · N · R · S · Ş · T · U · V · Z
+**Hızlı Atlama:** A · B · C · Ç · D · E · F · G · H · İ · K · L · M · N · R · S · Ş · T · U · Ü · V · Z
 
 ---
 
@@ -16,9 +16,12 @@ Tasavvuf literatüründe sıkça kullanılan temel kavramların kısa, açık ve
 - **Bâtın ve Zâhir** *[Epistemoloji & Usûl]*: *Zâhir*, dinin ve metnin dışsal/hukukî/görünen yönü; *bâtın*, kalbî, ahlaki ve içsel anlam boyutudur. Klasik ana akımda biri diğerini iptal etmez; birlikte bütünlük oluşturur.
 - **Bekâ** *[Hâl & Makam]*: *Fenâ* (benliğin kötü vasıflardan ve bağımsızlık vehminden erimesi) sonrasında, sâlikin Hakk'ın isimleriyle ve ayık bir şuurla yeniden kalıcı diriliş hâli (*bekâ billâh*).
 - **Biat / İntisap** *[Tarikat & Âdâb]*: Müridin, bir mürşidin rehberliği altında nefs terbiyesine ve ahlaki dönüşüme girmeyi iradî olarak taahhüt etmesi.
+- **Cehrî ve Hafî Zikir** *[Tarikat & Âdâb]*: *Cehrî zikir*, toplu ve sesli olarak icra edilen zikir (Kâdirî, Halvetî, Rifâî çizgisi); *hafî zikir* ise sessiz, kalbî ve içsel odaklanmaya dayalı zikirdir (Nakşibendî çizgisi).
 - **Cem ve Fark** *[Hâl & Makam]*: *Cem*, kulun bütün fiil ve varlıkta yalnızca Hakk'ın kudretini müşahede etmesi; *fark*, yeniden ayıklığa dönerek kulun sorumluluğunu, sebep-sonuç düzenini ve şer'î ölçüyü fark etmesidir (*cem'ü'l-cem* olgun denge hâlidir).
 - **Cezbe** *[Hâl & Makam]*: Kişinin kendi gayretiyle değil, ilahi bir çekim ve lütufla aniden derin bir vecd ve yakınlık hâline çekilmesi.
 - **Çile / Erbain** *[Tarikat & Âdâb]*: Sâlikin nefsini arındırmak ve dikkatini toplamak için belirli bir disiplin altında (çoğu kez 40 gün süren *erbain*) dünya meşgalesinden çekilip yoğun ibadet ve murâkabe yapması.
+- **Devrân** *[Tarikat & Âdâb]*: Özellikle Halvetiyye ve Kâdiriyye gibi bazı tarikatlarda halka hâlinde dönerek ve ilâhiler eşliğinde yapılan toplu *cehrî* zikir usûlü.
+- **Esmâ-i Seb'a** *[Nefs & Ahlak]*: Özellikle Halvetî geleneğinde nefsin yedi mertebesinin arındırılması için aşamalı olarak talim edilen yedi ilahi isim disiplini.
 - **Fakr** *[Nefs & Ahlak]*: Yalnızca maddî yoksulluk değil; insanın her an Allah'a muhtaç olduğunu derinden kavraması ve hiçbir şeyi kendi mutlak mülkü saymaması (*"benim değil, emanettir"* bilinci).
 - **Fenâ** *[Hâl & Makam]*: İnsanın kendi benlik iddiasını, nefsânî tutkularını ve bağımsız varlık vehmini ilahi hakikat karşısında yitirmesi (*fenâ fi'l-ef'âl*, *fi's-sıfât*, *fi'z-zât* mertebeleri).
 - **Fütüvvet** *[Tarikat & Âdâb]*: Yiğitlik, cömertlik, dürüstlük ve başkasını kendine tercih etme (*îsâr*) temelli gençlik ve esnaf ahlakı geleneği (Anadolu'daki kurumsal karşılığı **Ahilik**).
@@ -27,6 +30,7 @@ Tasavvuf literatüründe sıkça kullanılan temel kavramların kısa, açık ve
 - **Halvet der Encümen** *[Tarikat & Âdâb]*: Nakşibendî ilkesi: *"Halk içinde Hak ile olmak"*. İnsanın bedenen toplum, iş ve aile hayatının içinde bulunurken kalben uyanık ve Allah'la bağını koruyarak yaşaması.
 - **Havf ve Recâ** *[Hâl & Makam]*: Allah'ın azameti ve kişinin kendi kusurları karşısındaki *korku/çekinme* (*havf*) ile rahmete duyulan *ümit* (*recâ*) arasındaki psikolojik denge.
 - **Hazarât-ı Hams** *[Ontoloji & İrfan]*: Ekberî irfanda varlığın beş ana tecellî mertebesi: Mutlak gayb (*zât*), ceberût/ervâh, melekût/misâl, mülk/şehâdet ve tümünü kuşatan *insan-ı kâmil*.
+- **Hırka** *[Tarikat & Âdâb]*: Mürşidin, sâlikin yola kabulünü (*hırka-i irâdet*) veya belli bir ahlaki olgunluğa eriştiğini (*hırka-i teberrük*) sembolize etmek üzere giydirdiği geleneksel derviş giysisi.
 - **Hikmet** *[Epistemoloji & Usûl]*: Eşyanın hakikatini ve sebep-sonuç düzenini yerli yerince bilip buna uygun davranma melekesi.
 - **Huşû** *[Hâl & Makam]*: İbadette ve hayatta kalbin dağınıklıktan kurtulup derin saygı, tevazu ve odaklanmış sükûnet içinde olması.
 - **İbâhîlik** *[Epistemoloji & Usûl]*: *"Hakikate ulaştım"* iddiasıyla dinin ve ahlakın temel sınırlarını (*şeriat*ı) terk etme sapması; klasik bütün ana akım sûfîler tarafından kesin olarak reddedilmiştir.
@@ -51,6 +55,7 @@ Tasavvuf literatüründe sıkça kullanılan temel kavramların kısa, açık ve
 - **Mürşid ve Mürîd** *[Tarikat & Âdâb]*: *Mürşid*, yol bilen, nefsin tuzaklarını tanıyan ve ehliyetli mânevî rehber; *mürîd* ise kendi iradesiyle arınma ve olgunlaşma talep eden yolcudur (*sâlik*).
 - **Nefs ve Mertebeleri** *[Nefs & Ahlak]*: İnsandaki ego, arzu ve benlik merkezi. Klasik tasavvufta genellikle yedi eğitim mertebesi üzerinden anlatılır: *emmâre* (kötülüğü emreden), *levvâme* (kendini kınayan), *mülhime* (ilham alan), *mutmainne* (huzura ermiş), *râziye* (razı olan), *marziyye* (razı olunan), *kâmile/sâfiye* (olgunlaşmış).
 - **Râbıta** *[Tarikat & Âdâb]*: Özellikle Nakşibendî geleneğinde sâlikin kalbini manevi odaklanmayla mürşidin ahlaki ve ruhani timsaline yöneltme pratiği (modern dönemde en çok tartışılan kavramlardan biridir).
+- **Rızâ (Rıdâ)** *[Hâl & Makam]*: İlahi takdirin tecellîsi karşısında kalbin itirazdan kurtulup sükûnet ve teslimiyetle karşılaması; pasif kadercilik değil, kulluk bilincinin olgunluk makamıdır.
 - **Riyâ** *[Nefs & Ahlak]*: İbadet ve iyiliği Allah için değil insanların beğenisi, itibarı veya övgüsü için yapma hastalığı (*gizli şirk* uyarısı).
 - **Riyâzet** *[Nefs & Ahlak]*: Nefsin aşırı arzu ve alışkanlıklarını (yeme, konuşma, uyku, hırs) ölçülü biçimde dizginleyerek iradeyi güçlendirme eğitimi.
 - **Sahv ve Sekr** *[Hâl & Makam]*: *Sahv*, ayıklık, temkin ve ölçülü şuur hâli (Bağdat/Cüneyd çizgisi); *sekr*, yoğun aşk ve vecd hâlinde kişinin geçici olarak aklî denetimi yitirmesi (Horasan/Bâyezîd çizgisi).
@@ -63,16 +68,19 @@ Tasavvuf literatüründe sıkça kullanılan temel kavramların kısa, açık ve
 - **Şeriat – Tarikat – Marifet – Hakikat** *[Epistemoloji & Usûl]*: Özellikle Anadolu irfanında birbirini iptal eden değil, kuşatan ve derinleştiren dört aşama: dış ölçü (*şeriat*), iç terbiye yolu (*tarikat*), hikmetli kavrayış (*marifet*) ve yaşanmış tevhid (*hakikat*).
 - **Takvâ** *[Nefs & Ahlak]*: Kişinin manevi ve ahlaki sınırları koruma bilinciyle sakınarak yaşaması.
 - **Tecellî** *[Ontoloji & İrfan]*: İlahi isim, sıfat ve nûrların âlemde, olaylarda ve insan kalbinde farklı derecelerde görünmesi ve yansıması.
+- **Tefekkür** *[Epistemoloji & Usûl]*: Âlemdeki düzeni, insanın kendi iç dünyasını ve ayetlerin hikmetini derin, sakin ve bilinçli bir dikkatle düşünme; tasavvufta ibadetin en yüksek biçimlerinden biri sayılır.
 - **Tenzîh ve Teşbîh** *[Ontoloji & İrfan]*: İbnü'l-Arabî düşüncesinde çift denge: Allah'ın hiçbir yaratılmışa benzemediğini vurgulayan aşkınlık (*tenzîh*) ile her varlığın O'nun isimlerini yansıttığını ifade eden yakınlık (*teşbîh*).
 - **Tevbe** *[Hâl & Makam]*: Sâlikin ilk makamı; yalnızca sözle özür dilemek değil, hatayı fark etme, samimi pişmanlık duyma ve aynı hataya dönmeme iradesiyle yeni bir yöne çevrilme (*nasûh tevbe*).
 - **Tevekkül** *[Hâl & Makam]*: Bütün makul sebep ve tedbirlere başvurduktan sonra sonucu Allah'a bırakma ve iç huzurunu koruma (pasif kadercilik veya tembellik değildir).
 - **Tevessül** *[Tarikat & Âdâb]*: Dua ederken salih amel veya mübarek şahsiyetleri vesile kılma anlayışı; modern Selefi ve ıslahatçı tartışmaların önde gelen başlıklarındandır.
 - **Tezkiye** *[Nefs & Ahlak]*: Nefsi kötü huylardan, kibirden, riyâdan ve gafletten arındırma süreci.
 - **Ubûdiyyet** *[Nefs & Ahlak]*: İnsanın kul olduğunu bilinciyle kabullenerek bağımlılık ve kibir iddiasından kurtulduğu en yüksek ahlaki özgürlük makamı.
+- **Üns ve Heybet** *[Hâl & Makam]*: İlahi *cemâl* tecellîsiyle kalpte doğan yakınlık ve huzur (*üns*) ile *celâl* tecellîsi karşısındaki derin saygı ve ürperti (*heybet*) dengesi.
 - **Vahdet-i Şühûd** *[Ontoloji & İrfan]*: İmâm-ı Rabbânî'nin geliştirdiği yaklaşım: Birlik varlık düzeyinde değil (*vücûd*), kulun manevi müşahede düzeyindedir (*şühûd*); *"her şey O'dur"* değil, *"her şey O'ndandır"*.
 - **Vahdet-i Vücûd** *[Ontoloji & İrfan]*: İbnü'l-Arabî ve Ekberî ekolle özdeşleşen ontolojik yaklaşım: Mutlak ve hakiki varlık birdir; âlemdeki çokluk, Hakk'ın isimlerinin farklı mertebelerdeki tecellîleridir.
 - **Vecd** *[Hâl & Makam]*: İlahi aşk, zikir veya tefekkür esnasında kişinin kendi iradesi dışında kalbini kuşatan yoğun manevi coşku ve kendinden geçme hâli.
 - **Velâyet** *[Ontoloji & İrfan]*: Kelime anlamıyla *"yakınlık ve dostluk"*; Allah'a gönülden yakın olma, takvâ ve ihlâsla olgunlaşma mertebesi.
+- **Verâ** *[Nefs & Ahlak]*: Yalnızca kesin haramlardan değil, ahlaki ve manevi olarak şüpheli olan şeylerden de titizlikle sakınma hassasiyeti.
 - **Vird** *[Tarikat & Âdâb]*: Sâlikin düzenli olarak her gün okuduğu belirli Kur'an bölümleri, dua ve zikir düzeni.
 - **Zevk** *[Epistemoloji & Usûl]*: Kitabî veya kulaktan dolma bilginin (*kâl*) ötesinde, bir hakikati bizzat tadarak ve yaşayarak (*hâl*) bilme mertebesi.
 - **Zikir** *[Tarikat & Âdâb]*: Unutmaya (*gaflet*) karşı Allah'ı bilinçli olarak hatırlama ve anma; toplu ve sesli (*cehrî*) veya sessiz ve kalbî (*hafî*) olarak icra edilebilir.

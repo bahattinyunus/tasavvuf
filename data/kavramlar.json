@@ -56,6 +56,13 @@
     "definition": "Müridin, bir mürşidin rehberliği altında nefs terbiyesine ve ahlaki dönüşüme girmeyi iradî olarak taahhüt etmesi."
   },
   {
+    "id": "cehri-ve-hafi-zikir",
+    "term": "Cehrî ve Hafî Zikir",
+    "letter": "C",
+    "category": "Tarikat & Âdâb",
+    "definition": "Cehrî zikir, toplu ve sesli olarak icra edilen zikir (Kâdirî, Halvetî, Rifâî çizgisi); hafî zikir ise sessiz, kalbî ve içsel odaklanmaya dayalı zikirdir (Nakşibendî çizgisi)."
+  },
+  {
     "id": "cem-ve-fark",
     "term": "Cem ve Fark",
     "letter": "C",
@@ -75,6 +82,20 @@
     "letter": "Ç",
     "category": "Tarikat & Âdâb",
     "definition": "Sâlikin nefsini arındırmak ve dikkatini toplamak için belirli bir disiplin altında (çoğu kez 40 gün süren erbain) dünya meşgalesinden çekilip yoğun ibadet ve murâkabe yapması."
+  },
+  {
+    "id": "devran",
+    "term": "Devrân",
+    "letter": "D",
+    "category": "Tarikat & Âdâb",
+    "definition": "Özellikle Halvetiyye ve Kâdiriyye gibi bazı tarikatlarda halka hâlinde dönerek ve ilâhiler eşliğinde yapılan toplu cehrî zikir usûlü."
+  },
+  {
+    "id": "esma-i-seb-a",
+    "term": "Esmâ-i Seb'a",
+    "letter": "E",
+    "category": "Nefs & Ahlak",
+    "definition": "Özellikle Halvetî geleneğinde nefsin yedi mertebesinin arındırılması için aşamalı olarak talim edilen yedi ilahi isim disiplini."
   },
   {
     "id": "fakr",
@@ -131,6 +152,13 @@
     "letter": "H",
     "category": "Ontoloji & İrfan",
     "definition": "Ekberî irfanda varlığın beş ana tecellî mertebesi: Mutlak gayb (zât), ceberût/ervâh, melekût/misâl, mülk/şehâdet ve tümünü kuşatan insan-ı kâmil."
+  },
+  {
+    "id": "hirka",
+    "term": "Hırka",
+    "letter": "H",
+    "category": "Tarikat & Âdâb",
+    "definition": "Mürşidin, sâlikin yola kabulünü (hırka-i irâdet) veya belli bir ahlaki olgunluğa eriştiğini (hırka-i teberrük) sembolize etmek üzere giydirdiği geleneksel derviş giysisi."
   },
   {
     "id": "hikmet",
@@ -301,6 +329,13 @@
     "definition": "Özellikle Nakşibendî geleneğinde sâlikin kalbini manevi odaklanmayla mürşidin ahlaki ve ruhani timsaline yöneltme pratiği (modern dönemde en çok tartışılan kavramlardan biridir)."
   },
   {
+    "id": "riza-rida",
+    "term": "Rızâ (Rıdâ)",
+    "letter": "R",
+    "category": "Hâl & Makam",
+    "definition": "İlahi takdirin tecellîsi karşısında kalbin itirazdan kurtulup sükûnet ve teslimiyetle karşılaması; pasif kadercilik değil, kulluk bilincinin olgunluk makamıdır."
+  },
+  {
     "id": "riya",
     "term": "Riyâ",
     "letter": "R",
@@ -385,6 +420,13 @@
     "definition": "İlahi isim, sıfat ve nûrların âlemde, olaylarda ve insan kalbinde farklı derecelerde görünmesi ve yansıması."
   },
   {
+    "id": "tefekkur",
+    "term": "Tefekkür",
+    "letter": "T",
+    "category": "Epistemoloji & Usûl",
+    "definition": "Âlemdeki düzeni, insanın kendi iç dünyasını ve ayetlerin hikmetini derin, sakin ve bilinçli bir dikkatle düşünme; tasavvufta ibadetin en yüksek biçimlerinden biri sayılır."
+  },
+  {
     "id": "tenzih-ve-tesbih",
     "term": "Tenzîh ve Teşbîh",
     "letter": "T",
@@ -427,6 +469,13 @@
     "definition": "İnsanın kul olduğunu bilinciyle kabullenerek bağımlılık ve kibir iddiasından kurtulduğu en yüksek ahlaki özgürlük makamı."
   },
   {
+    "id": "uns-ve-heybet",
+    "term": "Üns ve Heybet",
+    "letter": "Ü",
+    "category": "Hâl & Makam",
+    "definition": "İlahi cemâl tecellîsiyle kalpte doğan yakınlık ve huzur (üns) ile celâl tecellîsi karşısındaki derin saygı ve ürperti (heybet) dengesi."
+  },
+  {
     "id": "vahdet-i-suhud",
     "term": "Vahdet-i Şühûd",
     "letter": "V",
@@ -453,6 +502,13 @@
     "letter": "V",
     "category": "Ontoloji & İrfan",
     "definition": "Kelime anlamıyla \"yakınlık ve dostluk\"; Allah'a gönülden yakın olma, takvâ ve ihlâsla olgunlaşma mertebesi."
+  },
+  {
+    "id": "vera",
+    "term": "Verâ",
+    "letter": "V",
+    "category": "Nefs & Ahlak",
+    "definition": "Yalnızca kesin haramlardan değil, ahlaki ve manevi olarak şüpheli olan şeylerden de titizlikle sakınma hassasiyeti."
   },
   {
     "id": "vird",

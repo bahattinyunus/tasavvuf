@@ -17,6 +17,8 @@ Sosyal medya, popüler romanlar ve bağlamından kopuk çeviriler; tasavvuf tari
 | *"Kuş ölür, sen uçuşu hatırla"* | Mevlânâ / Yunus Emre | `Yanlış Atıf` | 20. yüzyıl İranlı şair **Füruğ Ferruhzad**'a (ö. 1967) ait bir dizedir. |
 | *"Evrene ne gönderirsen onu alırsın / Bütün evren sana yardım eder"* | Mevlânâ / İbnü'l-Arabî | `Modern Kurgu` | Çağdaş *New Age* / kişisel gelişim ve Paulo Coelho (*Simyacı*) söylemlerinin anakronik yakıştırmasıdır. |
 | *"İlim bir noktaydı, onu cahiller çoğalttı"* | Hz. Ali / Klasik Sûfîler | `Menkıbe / Şerh Geleneği` | Klasik şerh literatüründe hikmetli söz olarak nakledilir; ancak kesin hadis/sened isnadı ihtilaflıdır, bu notla aktarılmalıdır. |
+| *"Ben gizli bir hazine idim, bilinmeyi sevdim..." (Kenz-i Mahfî)* | Hadis-i Kudsî / İbnü'l-Arabî Geleneği | `Menkıbe / Şerh Geleneği` | İbn Hacer, Sehâvî ve Aliyyü'l-Kârî gibi hadis âlimleri senedinin sahih olmadığını belirtir; ancak irfanî şerh geleneğinde yaratılışın hikmetini anlatan bir *mana/keşf* motifi olarak yaygın biçimde yorumlanmıştır. |
+| *"Aklını bırak, kalbine bak; tasavvufta akıl işe yaramaz"* | Mevlânâ / Genel Tasavvuf | `Bağlam Kayması` | Klasik tasavvufta reddedilen şey *akl-ı küllî* veya sağlam muhakeme değil, kibirli ve indirgemeci *akl-ı cüz'î*dir; Gazzâlî ve Konevî akıl ile irfanı birbirini tamamlayan mertebeler olarak görür. |
 | *"Bizim bu yolumuz Kitap ve Sünnet ile kayıtlıdır..."* | Cüneyd-i Bağdâdî | `Doğrulanmış` | Kuşeyrî'nin *er-Risâletü'l-Kuşeyriyye*'sinde kayıtlı erken ve sahih Bağdat ekolü ölçütüdür. |
 
 ---
@@ -58,7 +60,17 @@ Sosyal medya, popüler romanlar ve bağlamından kopuk çeviriler; tasavvuf tari
 - **Filolojik / Tarihsel Bulgu:** Erken dönem klasik hadis kaynaklarında ve güvenilir sened zincirlerinde doğrudan doğrulanabilen bir ifade değildir; ancak geç klasik dönem tasavvuf ve şerh edebiyatında hikmetli söz olarak yer bulmuştur.
 - **Doğru Kullanım:** Kesin bir ayet/hadis veya belirli bir sahâbînin kesin sözü gibi sunulmamalı; *"tasavvufi hikmet ve şerh geleneğinde nakledilir"* kaydıyla kullanılmalıdır.
 
-### Vaka 8 (Olumlu Örnek): *"Bizim bu yolumuz Kitap ve Sünnet ile kayıtlıdır..."*
+### Vaka 8: *"Ben gizli bir hazine idim, bilinmeyi sevdim..." (Kenz-i Mahfî)*
+- **Neden Yayıldı?** Ekberî irfanda ve klasik divan şiirinde yaratılışın gayesini ve *tecellî* metafiziğini özetleyen en güçlü metafor olarak yüzyıllardır işlenmiştir.
+- **Filolojik / Tarihsel Bulgu:** Kütüb-i Sitte gibi temel hadis külliyatlarında yer almaz; **İbn Hacer el-Askalânî**, **Sehâvî** ve **Aliyyü'l-Kârî** gibi muhaddisler sened bakımından sabit olmadığını kaydeder. Buna karşılık **İbnü'l-Arabî** ve sonraki şârihler, metnin seneden değil *mana ve keşf* bakımından Kur'an'daki *"Ben cinleri ve insanları ancak bana kulluk/marifet etsinler diye yarattım"* (Zâriyât, 51/56) ayetiyle uyumlu olduğunu savunmuşlardır.
+- **Doğru Kullanım:** *"Sahih hadis-i kudsî"* diye kesin isnat yapılmamalı; *"hadis tenkidi açısından senedi ihtilaflı/zayıf kabul edilen, ancak tasavvuf şerh geleneğinde yaratılış hikmetini açıklamak için sıkça kullanılan Kenz-i Mahfî rivayeti"* kaydıyla aktarılmalıdır.
+
+### Vaka 9: *"Aklını bırak, kalbine bak; tasavvufta akıl işe yaramaz"*
+- **Neden Yayıldı?** Modern popüler kültürde mistisizm çoğu zaman akıl-dışılık (*irrasyonalizm*) ile özdeşleştirildiğinden, Mevlânâ'nın *akl-ı cüz'î* eleştirileri bütün aklın reddi gibi okunmuştur.
+- **Filolojik / Tarihsel Bulgu:** Mevlânâ *Mesnevî*'de çıkarcı, kibirli ve sınırlı ***akl-ı cüz'î*** (tikel akıl) ile vahiy ve hikmetle aydınlanan ***akl-ı küllî*** (tümel akıl) arasında kesin bir ayrım yapar. Benzer biçimde **Muhâsibî**, **Gazzâlî** ve **Sadreddin Konevî**, aklı irfanın düşmanı değil, sınırı bilindiğinde vazgeçilmez bir rehberi sayar.
+- **Doğru Kullanım:** Tasavvufun akıl-karşıtı (*anti-rasyonel*) değil, aklın sınırlarını fark eden **akıl-üstü (*trans-rasyonel*)** bir epistemoloji kurduğu vurgulanmalıdır.
+
+### Vaka 10 (Olumlu Örnek): *"Bizim bu yolumuz Kitap ve Sünnet ile kayıtlıdır..."*
 - **Filolojik / Tarihsel Bulgu:** Bağdat *sahv* ekolünün öncüsü **Cüneyd-i Bağdâdî**'ye (ö. 910) ait bu ilke, **Abdülkerîm el-Kuşeyrî**'nin (ö. 1072) ***er-Risâletü'l-Kuşeyriyye*** adlı temel eserinde kayıtlıdır.
 - **Doğru Kullanım:** Erken klasik dönemde tasavvufun zâhirî ve ilmî ölçütlerle kurduğu bağı belgelemek için güvenle atıf yapılabilir.
 

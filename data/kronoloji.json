@@ -225,7 +225,16 @@
     "significance": "Hikmetü'l-İşrâk ile İşrâkî felsefenin doğuşu"
   },
   {
-    "id": "k-26-feriduddin-attar-necmeddin-i-kub",
+    "id": "k-26-ebu-medyen-el-magribi",
+    "era_index": 3,
+    "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
+    "date": "ö. 1198",
+    "sort_year": 1198,
+    "title": "Ebû Medyen el-Mağribî",
+    "significance": "Kuzey Afrika ve Endülüs tasavvufunun kurucu kutbu; Şâzeliyye ve İbnü'l-Arabî üzerindeki büyük etkisi"
+  },
+  {
+    "id": "k-27-feriduddin-attar-necmeddin-i-kub",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1221",
@@ -234,7 +243,7 @@
     "significance": "Mantıku't-Tayr edebî zirvesi ve Kübreviyye ekolü"
   },
   {
-    "id": "k-27-sehabeddin-suhreverdi",
+    "id": "k-28-sehabeddin-suhreverdi",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1234",
@@ -243,7 +252,16 @@
     "significance": "Avârifü'l-Maârif — tekke âdâbının klasik anayasası"
   },
   {
-    "id": "k-28-muhyiddin-ibnu-l-arabi",
+    "id": "k-29-muinuddin-cisti",
+    "era_index": 3,
+    "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
+    "date": "ö. 1236",
+    "sort_year": 1236,
+    "title": "Muînüddin Çiştî",
+    "significance": "Hindistan'da (Ecmîr) Çiştiyye tarikatının kurucusu; aşevi (lenger) ve merhamet geleneği"
+  },
+  {
+    "id": "k-30-muhyiddin-ibnu-l-arabi",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1240",
@@ -252,7 +270,7 @@
     "significance": "Fusûsü'l-Hikem ve el-Fütûhât ile vahdet-i vücûd / Ekberî metafizik"
   },
   {
-    "id": "k-29-ebu-l-hasan-es-sazeli",
+    "id": "k-31-ebu-l-hasan-es-sazeli",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1258",
@@ -261,7 +279,7 @@
     "significance": "Mağrib ve Mısır merkezli Şâzeliyye tarikatı"
   },
   {
-    "id": "k-30-haci-bektas-i-veli",
+    "id": "k-32-haci-bektas-i-veli",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1271?",
@@ -270,7 +288,7 @@
     "significance": "Anadolu ve Balkanlar'da Horasan erenleri mirası, Türkçe irşad ve Bektâşiyye"
   },
   {
-    "id": "k-31-mevlana-celaleddin-rumi",
+    "id": "k-33-mevlana-celaleddin-rumi",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1273",
@@ -279,7 +297,7 @@
     "significance": "Mesnevî ve Dîvân-ı Kebîr; Mevleviyye'nin doğuşu"
   },
   {
-    "id": "k-32-sadreddin-konevi",
+    "id": "k-34-sadreddin-konevi",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1274",
@@ -288,7 +306,16 @@
     "significance": "Ekberî irfanın mantık ve felsefe diliyle sistemleştirilmesi"
   },
   {
-    "id": "k-33-yunus-emre",
+    "id": "k-35-ibn-ataullah-el-iskenderi",
+    "era_index": 3,
+    "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
+    "date": "ö. 1309",
+    "sort_year": 1309,
+    "title": "İbn Atâullah el-İskenderî",
+    "significance": "el-Hikemü'l-Atâiyye ile Şâzelî irfanının aforizmik zirvesi"
+  },
+  {
+    "id": "k-36-yunus-emre",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1320?",
@@ -297,7 +324,16 @@
     "significance": "Duru Anadolu Türkçesiyle yüksek irfanın halk diline taşınması"
   },
   {
-    "id": "k-34-ibn-teymiyye",
+    "id": "k-37-nizamuddin-evliya-emir-husrev",
+    "era_index": 3,
+    "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
+    "date": "ö. 1325",
+    "sort_year": 1325,
+    "title": "Nizâmüddin Evliyâ & Emîr Hüsrev",
+    "significance": "Delhi'de Çiştiyye'nin olgunlaşması ve Güney Asya tasavvuf mûsikîsi/edebiyatı"
+  },
+  {
+    "id": "k-38-ibn-teymiyye",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1328",
@@ -306,7 +342,7 @@
     "significance": "Vahdet-i vücûd eleştirisi; sonraki Selefi okumalar için temel referans"
   },
   {
-    "id": "k-35-davud-i-kayseri",
+    "id": "k-39-davud-i-kayseri",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1350",
@@ -315,7 +351,7 @@
     "significance": "Ekberî irfanın ilk Osmanlı medresesine (İznik) girişi"
   },
   {
-    "id": "k-36-bahaeddin-naksibend",
+    "id": "k-40-bahaeddin-naksibend",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1389",
@@ -324,7 +360,7 @@
     "significance": "Hafî zikir ve halvet der encümen ilkesiyle Nakşibendiyye"
   },
   {
-    "id": "k-37-haci-bayram-i-veli",
+    "id": "k-41-haci-bayram-i-veli",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1430",
@@ -333,7 +369,7 @@
     "significance": "Ankara merkezli Bayramiyye; üretim, hizmet ve zâhir–bâtın dengesi"
   },
   {
-    "id": "k-38-molla-fenari",
+    "id": "k-42-molla-fenari",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1431",
@@ -342,7 +378,7 @@
     "significance": "Osmanlı'nın ilk şeyhülislamlarından; fıkıh–mantık–irfan birliği"
   },
   {
-    "id": "k-39-esrefoglu-rumi",
+    "id": "k-43-esrefoglu-rumi",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1469",
@@ -351,7 +387,7 @@
     "significance": "Müzekki'n-Nüfûs ile Anadolu Türkçesinde nefs terbiyesi klasiği"
   },
   {
-    "id": "k-40-abdurrahman-cami",
+    "id": "k-44-abdurrahman-cami",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1492",
@@ -360,7 +396,7 @@
     "significance": "Nefahâtü'l-Üns ve geç klasik edebî irfan zirvesi"
   },
   {
-    "id": "k-41-aise-el-bauniyye",
+    "id": "k-45-aise-el-bauniyye",
     "era_index": 3,
     "era": "Tarikatlaşma ve İrfan Zirvesi (12–15. Yüzyıl)",
     "date": "ö. 1517",
@@ -369,7 +405,7 @@
     "significance": "el-Müntehab fî Usûli'r-Rüteb — en çok eser veren klasik kadın sûfî müelliflerden"
   },
   {
-    "id": "k-42-imam-i-rabbani-ahmed-sirhindi",
+    "id": "k-46-imam-i-rabbani-ahmed-sirhindi",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "ö. 1624",
@@ -378,7 +414,7 @@
     "significance": "Vahdet-i vücûda karşı vahdet-i şühûd yaklaşımı; Müceddidiyye"
   },
   {
-    "id": "k-43-aziz-mahmud-hudayi",
+    "id": "k-47-aziz-mahmud-hudayi",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "ö. 1628",
@@ -387,7 +423,7 @@
     "significance": "Üsküdar merkezli Celvetiyye; Osmanlı devlet–tekke dengesinin simge ismi"
   },
   {
-    "id": "k-44-kadizadeliler-sivasiler-tartisma",
+    "id": "k-48-kadizadeliler-sivasiler-tartisma",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "17. yy",
@@ -396,7 +432,7 @@
     "significance": "İstanbul'da semâ, devrân, kabir ziyareti ve bid'at üzerine zâhir–bâtın gerilimi"
   },
   {
-    "id": "k-45-molla-sadra",
+    "id": "k-49-molla-sadra",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "ö. 1640",
@@ -405,7 +441,7 @@
     "significance": "Hikmet-i Müteâliye ile İşrâkîlik, Ekberîlik ve Meşşâîliğin sentezi"
   },
   {
-    "id": "k-46-niyazi-i-misri",
+    "id": "k-50-niyazi-i-misri",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "ö. 1694",
@@ -414,7 +450,7 @@
     "significance": "Halvetî–Mısrî şair; güçlü vahdet-i vücûd şiiri ve eleştirel duruşu"
   },
   {
-    "id": "k-47-ismail-hakki-bursevi",
+    "id": "k-51-ismail-hakki-bursevi",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "ö. 1725",
@@ -423,7 +459,7 @@
     "significance": "Rûhu'l-Beyân işârî tefsiri ve ansiklopedik irfan külliyatı"
   },
   {
-    "id": "k-48-sah-veliyyullah-ed-dihlevi",
+    "id": "k-52-sah-veliyyullah-ed-dihlevi",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "ö. 1762",
@@ -432,7 +468,7 @@
     "significance": "Neo-Sufizm / içsel ihya ve uzlaştırma arayışı"
   },
   {
-    "id": "k-49-seyh-galib",
+    "id": "k-53-seyh-galib",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "ö. 1799",
@@ -441,7 +477,16 @@
     "significance": "Galata Mevlevîhânesi postnişini; Hüsn ü Aşk ile divan şiirinin son zirvesi"
   },
   {
-    "id": "k-50-mevlana-halid-i-bagdadi",
+    "id": "k-54-ahmed-et-ticani",
+    "era_index": 4,
+    "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
+    "date": "ö. 1815",
+    "sort_year": 1815,
+    "title": "Ahmed et-Tîcânî",
+    "significance": "Fas merkezli Tîcâniyye tarikatının kuruluşu ve Batı Afrika'ya yayılışı"
+  },
+  {
+    "id": "k-55-mevlana-halid-i-bagdadi",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "ö. 1827",
@@ -450,7 +495,7 @@
     "significance": "Nakşibendiyye–Hâlidiyye koluyla 19. yüzyılda geniş yenilenme ağı"
   },
   {
-    "id": "k-51-meclis-i-mesayih-in-kurulusu",
+    "id": "k-56-meclis-i-mesayih-in-kurulusu",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "1866",
@@ -459,7 +504,25 @@
     "significance": "Osmanlı'da tekkelerin merkezî idari denetim ve ıslah girişimi"
   },
   {
-    "id": "k-52-efgani-abduh-resid-riza-muhammed",
+    "id": "k-57-emir-abdulkadir-el-cezairi",
+    "era_index": 4,
+    "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
+    "date": "ö. 1883",
+    "sort_year": 1883,
+    "title": "Emîr Abdülkâdir el-Cezâirî",
+    "significance": "Cezayir direniş önderi ve Kitâbü'l-Mevâkıf ile Ekberî irfanın modern eşikteki büyük şârihi"
+  },
+  {
+    "id": "k-58-seyh-amadou-bamba",
+    "era_index": 4,
+    "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
+    "date": "ö. 1927",
+    "sort_year": 1927,
+    "title": "Şeyh Amadou Bamba",
+    "significance": "Senegal'de emek ahlakı ve şiddetsiz direniş temelli Mürîdiyye hareketinin kurucusu"
+  },
+  {
+    "id": "k-59-efgani-abduh-resid-riza-muhammed",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "19–20. yy",
@@ -468,7 +531,7 @@
     "significance": "İslam dünyasında modernleşme, pasifizm eleştirisi ve tasavvufu yeniden okuma dalgaları"
   },
   {
-    "id": "k-53-677-sayili-kanun-turkiye",
+    "id": "k-60-677-sayili-kanun-turkiye",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "1925",
@@ -477,7 +540,7 @@
     "significance": "Tekke, zâviye ve türbelerin kapatılması; mirasın akademi, vakıf ve yayıncılığa taşınması"
   },
   {
-    "id": "k-54-semiha-ayverdi",
+    "id": "k-61-semiha-ayverdi",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "ö. 1993",
@@ -486,7 +549,7 @@
     "significance": "Anadolu–Osmanlı tasavvuf ve şehir kültürünü modern Türk edebiyatında yaşatan mütefekkir"
   },
   {
-    "id": "k-55-massignon-corbin-schimmel-gu-non",
+    "id": "k-62-massignon-corbin-schimmel-gu-non",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "20. yy",
@@ -495,7 +558,7 @@
     "significance": "Batı'da filolojik/akademik tasavvuf araştırmaları ve Gelenekselci (Perennialist) ekolün yükselişi"
   },
   {
-    "id": "k-56-kuresel-rumi-fenomeni-ve-dijital",
+    "id": "k-63-kuresel-rumi-fenomeni-ve-dijital",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "1990'lar+",
@@ -504,7 +567,7 @@
     "significance": "Popüler kültürde bağlam kopuşu riski; sosyal medya ve dijital zikir/arşiv ağları"
   },
   {
-    "id": "k-57-bilissel-bilimler-ekoloji-ve-yap",
+    "id": "k-64-bilissel-bilimler-ekoloji-ve-yap",
     "era_index": 4,
     "era": "Klasik Sonrası, Modernleşme ve Dijital Çağ (16–21. Yüzyıl)",
     "date": "21. yy+",
