@@ -2,7 +2,7 @@
 
 > [← Ana Sayfa](../README.md) · [Kronoloji](./kronoloji.md) · [Kavram Sözlüğü](./kavram-sozlugu.md)
 
-Bu kaynakça, `tasavvuf-atlasi` araştırmalarında başvurulan temel klasik eserler ile modern Türkçe ve uluslararası akademik literatürü kategorize edilmiş hâlde sunar.
+Bu kaynakça, `tasavvuf` araştırmalarında başvurulan temel klasik eserler ile modern Türkçe ve uluslararası akademik literatürü kategorize edilmiş hâlde sunar.
 
 ---
 

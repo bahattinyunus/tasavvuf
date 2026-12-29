@@ -1,6 +1,6 @@
 # Katkı ve Doğrulama Rehberi (`CONTRIBUTING.md`)
 
-`tasavvuf-atlasi`, kaynak-odaklı, karşılaştırmalı ve kronolojik bir açık araştırma deposudur. Bu depoya katkı sunarken aşağıdaki editoryal ve metodolojik ilkelerin gözetilmesi beklenir.
+`tasavvuf`, kaynak-odaklı, karşılaştırmalı ve kronolojik bir açık araştırma deposudur. Bu depoya katkı sunarken aşağıdaki editoryal ve metodolojik ilkelerin gözetilmesi beklenir.
 
 ---
 
