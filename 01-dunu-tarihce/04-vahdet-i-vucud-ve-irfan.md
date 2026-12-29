@@ -1,6 +1,6 @@
 # Vahdet-i Vücûd ve İrfan: Ontolojik ve Edebi Zirve (12–17. Yüzyıl)
 
-> [← Tarikatlaşma ve Tekkeler](./03-tarikatlasma-ve-tekkeler.md) · [Ana Sayfa](../README.md) · [Sonraki: Modern Dönem →](../02-bugunu-modern-donem/01-reform-ve-tasfiye-tartismalari.md)
+> [← Tarikatlaşma ve Tekkeler](./03-tarikatlasma-ve-tekkeler.md) · [Ana Sayfa](../README.md) · [Sonraki: Anadolu ve Osmanlı İrfanı →](./05-anadolu-osmanli-irfani-ve-sanat.md)
 
 12. ve 13. yüzyıllarla birlikte tasavvuf, yalnızca amelî bir ahlak ve riyazet disiplini (*tasavvuf-ı amelî*) olmaktan çıkıp varlık, bilgi ve kozmoloji sorularına kapsamlı cevaplar üreten **nazarî (felsefi) irfan** katmanına ulaştı. Aynı çağda Farsça ve Türkçe şiir dili, bu derin düşüncenin estetik taşıyıcısı hâline geldi.
 
@@ -27,6 +27,16 @@ Endülüs'te doğup Şam'da vefat eden **Muhyiddin İbnü'l-Arabî** (ö. 1240; 
 - **Dâvûd-ı Kayserî (ö. 1350):** İlk Osmanlı medresesi olan İznik Medresesi'nin müderrisi; *Fusûsü'l-Hikem* şerhi ve meşhur *Mukaddime*siyle Ekberî irfanı Osmanlı ilim geleneğine taşıdı.
 - **Molla Fenârî (ö. 1431):** Osmanlı'nın ilk şeyhülislamlarından biri olarak fıkıh, mantık ve Ekberî irfanı birleştirdi.
 - **İşrâkîlikle Etkileşim:** **Şehâbeddin es-Sühreverdî el-Maktûl** (ö. 1191), *Hikmetü'l-İşrâk* adlı eseriyle varlığı **nûr** ve karanlık mertebeleri üzerinden okuyarak özellikle İran ve Osmanlı irfan felsefesine derin izler bıraktı (ilerleyen çağlarda **Molla Sadrâ**, ö. 1640, bu hatları *Hikmet-i Müteâliye* ile sentezledi).
+
+```mermaid
+flowchart LR
+    IA["İbnü'l-Arabî (ö. 1240)\nFusûs · Fütûhât"] --> SK["Sadreddin Konevî (ö. 1274)\nFelsefi Sistemleşme"]
+    SK --> AK["Abdürrezzâk Kâşânî (ö. 1335?)\nIstılâhât & Şerh"]
+    SK --> DK["Dâvûd-ı Kayserî (ö. 1350)\nİznik Medresesi"]
+    DK --> MF["Molla Fenârî (ö. 1431)\nOsmanlı İlim Geleneği"]
+    MF --> OI["Osmanlı İrfan & Şerh Havzası"]
+    IA -. "Mukabele & Eleştiri" .-> IR["İmâm-ı Rabbânî (ö. 1624)\nVahdet-i Şühûd"]
+```
 
 ---
 

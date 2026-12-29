@@ -20,10 +20,11 @@ Temel araştırma sorusu şudur: **Tasavvuf ne zaman ve nasıl başladı, hangi 
 4. [Yarını: Epistemoloji, Nörobilim, Ekoloji ve Yapay Zeka](#-yarını-epistemoloji-nörobilim-ekoloji-ve-yapay-zeka)
 5. [Dönemler ve Dönüşüm Matrisi](#-dönemler-ve-dönüşüm-matrisi)
 6. [İlim, Marifet ve İrfan Ayrımı](#-ilim-marifet-ve-irfan-ayrımı)
-7. [Temel Istılahlar (Kavram Haritası)](#-temel-ıstılahlar-kavram-haritası)
+7. [Temel Istılahlar (Kavram Haritası)](#-temel-istılahlar-kavram-haritası)
 8. [Seçkin Alıntılar ve Kısa Şerh Notları](#-seçkin-alıntılar-ve-kısa-şerh-notları)
 9. [Klasik ve Akademik Kaynakça](#-klasik-ve-akademik-kaynakça)
-10. [Katkı, Doğrulama ve Atıf Protokolü](#-katkı-doğrulama-ve-atıf-protokolü)
+10. [Açık Veri, Doğrulama ve İnteraktif Web Atlası](#-açık-veri-doğrulama-ve-interaktif-web-atlası)
+11. [Katkı, Doğrulama ve Atıf Protokolü](#-katkı-doğrulama-ve-atıf-protokolü)
 
 ---
 
@@ -39,7 +40,9 @@ tasavvuf/
 │   ├── 01-zuht-ve-ilk-nuveler.md
 │   ├── 02-bagdat-horasan-ekolleri.md
 │   ├── 03-tarikatlasma-ve-tekkeler.md
-│   └── 04-vahdet-i-vucud-ve-irfan.md
+│   ├── 04-vahdet-i-vucud-ve-irfan.md
+│   ├── 05-anadolu-osmanli-irfani-ve-sanat.md
+│   └── 06-kadin-sufiler-ve-irfan.md
 ├── 02-bugunu-modern-donem/
 │   ├── 01-reform-ve-tasfiye-tartismalari.md
 │   ├── 02-kuresellesme-ve-bati-okumalari.md
@@ -50,22 +53,34 @@ tasavvuf/
 │   └── 03-yapay-zeka-insan-i-kamil-ve-bilinc.md
 ├── 04-alintilar-ve-metin-tenkidi/
 │   ├── klasik-divan-ve-risaleler.md
+│   ├── apokrif-sozler-ve-vaka-analizleri.md
 │   └── karsilastirmali-serhler.md
-└── docs/
-    ├── kronoloji.md
-    ├── kavram-sozlugu.md
-    └── kaynakca.md
+├── docs/
+│   ├── kronoloji.md
+│   ├── kavram-sozlugu.md
+│   ├── kaynakca.md
+│   └── okuma-rehberi.md
+├── data/                # Markdown'dan deterministik üretilen JSON veri setleri
+├── scripts/
+│   ├── build_atlas_data.py
+│   └── validate_repo.py
+├── site/                # Sıfır bağımlılıklı interaktif web atlası
+│   ├── index.html
+│   ├── styles.css
+│   ├── app.js
+│   └── atlas-bundle.js
+└── .github/             # CI doğrulama, GitHub Pages ve şablonlar
 ```
 
 ### Hızlı Gezinti Tablosu
 
 | Modül | Odak Alanı | Dosyalar |
 | :--- | :--- | :--- |
-| **Dünü** | Zühd dönemi, ilk sûfîler, Bağdat–Horasan ekolleri, tarikatlaşma ve felsefi irfan | [01-zuht-ve-ilk-nuveler.md](./01-dunu-tarihce/01-zuht-ve-ilk-nuveler.md) · [02-bagdat-horasan-ekolleri.md](./01-dunu-tarihce/02-bagdat-horasan-ekolleri.md) · [03-tarikatlasma-ve-tekkeler.md](./01-dunu-tarihce/03-tarikatlasma-ve-tekkeler.md) · [04-vahdet-i-vucud-ve-irfan.md](./01-dunu-tarihce/04-vahdet-i-vucud-ve-irfan.md) |
+| **Dünü** | Zühd dönemi, Bağdat–Horasan, tarikatlaşma, irfan, Anadolu–Osmanlı ve kadın sûfîler | [01-zuht-ve-ilk-nuveler.md](./01-dunu-tarihce/01-zuht-ve-ilk-nuveler.md) · [02-bagdat-horasan-ekolleri.md](./01-dunu-tarihce/02-bagdat-horasan-ekolleri.md) · [03-tarikatlasma-ve-tekkeler.md](./01-dunu-tarihce/03-tarikatlasma-ve-tekkeler.md) · [04-vahdet-i-vucud-ve-irfan.md](./01-dunu-tarihce/04-vahdet-i-vucud-ve-irfan.md) · [05-anadolu-osmanli-irfani-ve-sanat.md](./01-dunu-tarihce/05-anadolu-osmanli-irfani-ve-sanat.md) · [06-kadin-sufiler-ve-irfan.md](./01-dunu-tarihce/06-kadin-sufiler-ve-irfan.md) |
 | **Bugünü** | Reform ve tasfiye tartışmaları, küreselleşme, Batı okumaları ve dijital tasavvuf | [01-reform-ve-tasfiye-tartismalari.md](./02-bugunu-modern-donem/01-reform-ve-tasfiye-tartismalari.md) · [02-kuresellesme-ve-bati-okumalari.md](./02-bugunu-modern-donem/02-kuresellesme-ve-bati-okumalari.md) · [03-dijital-cemaat-ve-algoritmik-zikir.md](./02-bugunu-modern-donem/03-dijital-cemaat-ve-algoritmik-zikir.md) |
 | **Yarını** | Bilişsel bilimler, ekolojik etik, yapay zeka ve insan-ı kâmil felsefesi | [01-bilissel-bilimler-ve-tefekkur.md](./03-yarini-gelecek-perspektifi/01-bilissel-bilimler-ve-tefekkur.md) · [02-ekolojik-etik-ve-emanet.md](./03-yarini-gelecek-perspektifi/02-ekolojik-etik-ve-emanet.md) · [03-yapay-zeka-insan-i-kamil-ve-bilinc.md](./03-yarini-gelecek-perspektifi/03-yapay-zeka-insan-i-kamil-ve-bilinc.md) |
-| **Metin Tenkidi** | Doğrulanmış klasik alıntılar, apokrif söz ayıklama ve karşılaştırmalı şerhler | [klasik-divan-ve-risaleler.md](./04-alintilar-ve-metin-tenkidi/klasik-divan-ve-risaleler.md) · [karsilastirmali-serhler.md](./04-alintilar-ve-metin-tenkidi/karsilastirmali-serhler.md) |
-| **Referans** | Kronoloji, kavram sözlüğü ve akademik kaynakça | [kronoloji.md](./docs/kronoloji.md) · [kavram-sozlugu.md](./docs/kavram-sozlugu.md) · [kaynakca.md](./docs/kaynakca.md) |
+| **Metin Tenkidi** | Doğrulanmış klasik alıntılar, apokrif söz vakaları ve karşılaştırmalı şerhler | [klasik-divan-ve-risaleler.md](./04-alintilar-ve-metin-tenkidi/klasik-divan-ve-risaleler.md) · [apokrif-sozler-ve-vaka-analizleri.md](./04-alintilar-ve-metin-tenkidi/apokrif-sozler-ve-vaka-analizleri.md) · [karsilastirmali-serhler.md](./04-alintilar-ve-metin-tenkidi/karsilastirmali-serhler.md) |
+| **Referans** | Kronoloji, kavram sözlüğü, kaynakça ve kademeli okuma rehberi | [kronoloji.md](./docs/kronoloji.md) · [kavram-sozlugu.md](./docs/kavram-sozlugu.md) · [kaynakca.md](./docs/kaynakca.md) · [okuma-rehberi.md](./docs/okuma-rehberi.md) |
 
 ---
 
@@ -126,7 +141,18 @@ Muhyiddin İbnü'l-Arabî ve Sadreddin Konevî ile varlık-merkezli (ontolojik) 
 >
 > — **Tasavvufi hikmet geleneğinde nakledilen özlü söz** (şerh literatürü)
 
-Detaylı inceleme: [04-vahdet-i-vucud-ve-irfan.md](./01-dunu-tarihce/04-vahdet-i-vucud-ve-irfan.md)
+Detaylı inceleme: [04-vahdet-i-vucud-ve-irfan.md](./01-dunu-tarihce/04-vahdet-i-vucud-ve-irfan.md) · [05-anadolu-osmanli-irfani-ve-sanat.md](./01-dunu-tarihce/05-anadolu-osmanli-irfani-ve-sanat.md) · [06-kadin-sufiler-ve-irfan.md](./01-dunu-tarihce/06-kadin-sufiler-ve-irfan.md)
+
+### Tarihsel Akış Özeti
+
+```mermaid
+flowchart LR
+    A["Zühd Çağı\n(7-8. yy)"] --> B["Bağdat & Horasan\n(9-11. yy)"]
+    B --> C["Tarikatlaşma & İrfan\n(11-15. yy)"]
+    C --> D["Anadolu & Osmanlı\n(13-19. yy)"]
+    D --> E["Modernite & Dijital\n(20-21. yy)"]
+    E --> F["Nörobilim · Ekoloji\n& Yapay Zeka"]
+```
 
 ---
 
@@ -223,11 +249,28 @@ Tam ve kategorize edilmiş bibliyografya için: [docs/kaynakca.md](./docs/kaynak
 
 ---
 
+## 🌐 Açık Veri, Doğrulama ve İnteraktif Web Atlası
+
+Bu depo, Markdown belgelerini **tek kaynak (*single source of truth*)** kabul ederek deterministik açık veri setleri (`data/*.json`) ve sıfır bağımlılıklı bir interaktif web atlası (`site/`) üretir.
+
+- **Web Atlasını Açma:** [`site/index.html`](./site/index.html) dosyasını doğrudan tarayıcıda açabilirsiniz (harici sunucu veya kurulum gerekmez). Tam metin bölüm okuyucu, `Ctrl+K` küresel arama, zaman çizelgesi, A–Z kavram sözlüğü, apokrif söz denetimi ve yerel ilerleme takibi destekli okuma müfredatı içerir.
+- **Veri ve Bundle Üretimi:**
+  ```bash
+  python scripts/build_atlas_data.py
+  ```
+- **Otomatik Depo Doğrulaması (UTF-8, bağlantılar, çapalar, tablolar ve veri senkronizasyonu):**
+  ```bash
+  python scripts/validate_repo.py
+  ```
+- **CI/CD:** GitHub Actions iş akışları (`.github/workflows/`), her push ve PR'da bütünlük kontrollerini çalıştırır ve `site/` dizinini GitHub Pages'e yayınlamaya hazır tutar.
+
+---
+
 ## 🛡️ Katkı, Doğrulama ve Atıf Protokolü
 
 1. **Kaynak Sadakati:** Alıntı ve atıflarda müellif, eser adı ve mümkünse bölüm/bab bilgisi belirtilir; bağlam dışı veya uydurma "Mevlânâ/Yunus sözü" dolaşımı ayıklanır.
 2. **Terminolojik Ayırım:** Tarihsel zühd dönemi, kurumsal tarikat yapısı ve felsefi irfan ekolleri birbirine karıştırılmaz.
-3. **Dizin Disiplini:** Yeni metinler ilgili klasöre eklenir; `docs/kronoloji.md`, `docs/kavram-sozlugu.md` ve `docs/kaynakca.md` eşzamanlı güncellenir.
+3. **Dizin ve Veri Disiplini:** Yeni metinler ilgili klasöre eklenir; `docs/kronoloji.md`, `docs/kavram-sozlugu.md`, `docs/kaynakca.md` ve `docs/okuma-rehberi.md` eşzamanlı güncellenir; ardından `python scripts/build_atlas_data.py` ve `python scripts/validate_repo.py` çalıştırılır.
 
 Ayrıntılı katkı kuralları için [CONTRIBUTING.md](./CONTRIBUTING.md) dosyasına bakabilirsiniz.
 

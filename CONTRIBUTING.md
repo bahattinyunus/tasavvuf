@@ -31,7 +31,10 @@ Yeni bir içerik eklerken ilgili klasör yapısına sadık kalın:
 - `02-bugunu-modern-donem/` — Reform, modernite, Batı okumaları ve dijitalleşme
 - `03-yarini-gelecek-perspektifi/` — Nörobilim, ekoloji, yapay zeka ve gelecek felsefesi
 - `04-alintilar-ve-metin-tenkidi/` — Doğrulanmış alıntılar ve karşılaştırmalı şerhler
-- `docs/` — Çatı referans belgeleri (`kronoloji.md`, `kavram-sozlugu.md`, `kaynakca.md`)
+- `docs/` — Çatı referans belgeleri (`kronoloji.md`, `kavram-sozlugu.md`, `kaynakca.md`, `okuma-rehberi.md`)
+- `data/` — Markdown dosyalarından deterministik olarak üretilen açık JSON veri setleri
+- `scripts/` — Veri üretici (`build_atlas_data.py`) ve depo doğrulayıcı (`validate_repo.py`)
+- `site/` — Sıfır bağımlılıklı interaktif web atlası
 
 Dosya adlarında küçük harf, Türkçe karaktersiz ASCII ve tire (`-`) kullanılır (örn. `04-vahdet-i-vucud-ve-irfan.md`).
 
@@ -42,6 +45,8 @@ Katkı göndermeden önce lütfen aşağıdakileri kontrol edin:
 - [ ] Alıntıların ve tarihsel bilgilerin kaynağı belirtildi.
 - [ ] Varsa yeni temel kavramlar [`docs/kavram-sozlugu.md`](./docs/kavram-sozlugu.md) dosyasına eklendi.
 - [ ] Yeni önemli tarihler/kişiler [`docs/kronoloji.md`](./docs/kronoloji.md) dosyasına işlendi.
-- [ ] Yeni kullanılan eserler [`docs/kaynakca.md`](./docs/kaynakca.md) dosyasına eklendi.
+- [ ] Yeni kullanılan eserler [`docs/kaynakca.md`](./docs/kaynakca.md) ve gerekirse [`docs/okuma-rehberi.md`](./docs/okuma-rehberi.md) dosyasına eklendi.
+- [ ] `python scripts/build_atlas_data.py` çalıştırılarak `data/` ve `site/atlas-bundle.js` güncellendi.
+- [ ] `python scripts/validate_repo.py` hatasız geçti.
 - [ ] Tüm göreli Markdown bağlantıları (`./` ve `../`) geçerli ve çalışıyor.
 - [ ] Metinde yazım, imla ve Markdown biçimlendirme hatası bulunmuyor.

@@ -1,6 +1,6 @@
 # Karşılaştırmalı Şerhler: Beş Temel Kavramsal Eksen
 
-> [← Klasik Divan ve Risaleler](./klasik-divan-ve-risaleler.md) · [Ana Sayfa](../README.md) · [Kronoloji →](../docs/kronoloji.md)
+> [← Apokrif Sözler ve Vaka Analizleri](./apokrif-sozler-ve-vaka-analizleri.md) · [Ana Sayfa](../README.md) · [Kronoloji →](../docs/kronoloji.md)
 
 Tasavvuf tarihindeki pek çok tartışma, zıt gibi görünen kavramların farklı dönemlerde ve farklı bağlamlarda nasıl konumlandığını görmemekten kaynaklanır. Bu belge, tasavvuf düşüncesinin beş kurucu karşılaştırmalı eksenini yan yana okur.
 
@@ -13,7 +13,8 @@ Tasavvuf tarihindeki pek çok tartışma, zıt gibi görünen kavramların farkl
 | **Temsilciler** | Cüneyd-i Bağdâdî, Kuşeyrî, Gazzâlî, Bahâeddin Nakşibend | Bâyezîd-i Bistâmî, Hallâc-ı Mansûr, erken Horasan çizgisi |
 | **İçsel Odak** | *Fenâ* sonrası uyanık şuurla *bekâ* ve sorumluluk | Yoğun ilahi aşk ve hayrette benliğin geçici olarak silinmesi |
 | **Dil ve İfade** | Ölçülü, temkinli, fıkhî ve ahlaki sınırları gözeten dil | Taşkın, paradoksal, *şatahat* barındıran ifade |
-| **Klasik Hüküm** | Çoğu klasik müellif (Hücvirî dahil) *sahv*ı *sekr*den daha olgun ve kuşatıcı bulur; ancak *sekr*i yaşayan samimi sûfîleri *mâzur* ve yüksek mertebede görür. |
+
+> **Klasik Hüküm:** Çoğu klasik müellif (Hücvirî dahil) *sahv*ı *sekr*den daha olgun ve kuşatıcı bulur; ancak *sekr*i yaşayan samimi sûfîleri *mâzur* ve yüksek mertebede görür.
 
 ---
 
@@ -24,7 +25,8 @@ Tasavvuf tarihindeki pek çok tartışma, zıt gibi görünen kavramların farkl
 | **Temsilciler** | İbnü'l-Arabî, Sadreddin Konevî, Dâvûd-ı Kayserî | İmâm-ı Rabbânî Ahmed Sirhindî (Nakşibendî–Müceddidî çizgi) |
 | **Temel İddia** | Hakiki ve mutlak varlık birdir; âlem Hakk'ın isim ve sıfatlarının tecellîsidir. | Birlik varlık düzeyinde (*vücûd*) değil, sâlikin müşahede/tecrübe düzeyindedir (*şühûd*). |
 | **Özlü Formül** | *"Heme ost"* olarak yanlış anlaşılsa da sahih Ekberî yorumda *tenzih + teşbih* dengesidir. | *"Heme ez ost"* — Her şey O'dur değil, **her şey O'ndandır**. |
-| **Ortak Zemin** | Her iki yaklaşım da panteizmi reddeder; Yaratıcı ile yaratılmış arasında aşılmaz bir ontolojik hiyerarşi ve kulluk bilinci (*ubûdiyyet*) gözetir. |
+
+> **Ortak Zemin:** Her iki yaklaşım da panteizmi reddeder; Yaratıcı ile yaratılmış arasında aşılmaz bir ontolojik hiyerarşi ve kulluk bilinci (*ubûdiyyet*) gözetir.
 
 ---
 
@@ -50,6 +52,27 @@ Tasavvuf tarihindeki pek çok tartışma, zıt gibi görünen kavramların farkl
 4. ***Hakikat*:** Bilgiden ve iddiadan öte yaşanmış tevhid, sükûnet ve tam teslimiyet hâli (*öz*).
 
 **Kritik Uyarı:** Klasik kaynaklar, *şeriat*ı bırakıp doğrudan *hakikat*e ulaşılabileceğini iddia eden tavırları (*ibâhîlik* / kuralsızlık) sapma olarak nitelemiştir; iç kabuk dış kabuk olmadan korunamaz.
+
+```mermaid
+flowchart LR
+    S["1. Şeriat\nDışsal Ölçü & Adalet"] --> T["2. Tarikat\nNefs Terbiyesi & Edep"]
+    T --> M["3. Marifet\nİçsel İdrak & Hikmet"]
+    M --> H["4. Hakikat\nYaşanmış Tevhid & Sükûnet"]
+```
+
+### *Nefs Mertebeleri* (Etvâr-ı Seb'a)
+
+Klasik terbiye sistemlerinde insanın içsel olgunlaşma seyri genellikle yedi nefs mertebesi üzerinden şematize edilir:
+
+```mermaid
+flowchart LR
+    N1["Emmâre\n(Kötülüğü emreden)"] --> N2["Levvâme\n(Kendini kınayan)"]
+    N2 --> N3["Mülhime\n(İlham alan)"]
+    N3 --> N4["Mutmainne\n(Huzura eren)"]
+    N4 --> N5["Râziye\n(Razı olan)"]
+    N5 --> N6["Marziyye\n(Razı olunan)"]
+    N6 --> N7["Kâmile / Sâfiye\n(Olgunlaşmış)"]
+```
 
 ---
 

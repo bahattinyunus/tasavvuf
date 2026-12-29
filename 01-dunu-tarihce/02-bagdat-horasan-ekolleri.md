@@ -23,7 +23,7 @@ Abbâsî hilafetinin ilim, fıkıh ve kelâm merkezi olan Bağdat'ta sûfîler, 
 
 - **Bâyezîd-i Bistâmî (ö. 874):** *Sekr* (manevi sarhoşluk) ve *fenâ* tecrübesini *"Sübhânî mâ a'zame şe'nî"* (Kendimi tenzih ederim, şânım ne yücedir!) gibi *şatahat* (taşkın sözler) biçiminde dile getirdi. Sonraki yüzyıllarda Cüneyd ve Serrâc gibi isimler bu ifadeleri *fenâ hâlinin dili* olarak te'vil ettiler.
 - **Hamdûn el-Kassâr (ö. 884) ve Melâmetîlik:** Nîşâbur'da ortaya çıkan *Melâmet* yolu; riyâ ve manevi kibri kökten yıkmak için iyilikleri gizlemeyi, insanların övgüsünden kaçınmayı ve nefsi daima kınama (*melâmet*) altında tutmayı esas aldı.
-- **Hakîm et-Tirmizî (ö. 910?):** *Hatmü'l-Evliyâ* ve *velâyet* (velîlik) teorisiyle sonraki yüzyıllarda İbnü'l-Arabî'ye dek uzanan epistemolojik ve kozmolojik mirası etkiledi.
+- **Hakîm et-Tirmizî (ö. 932?; bazı kaynaklarda ~910):** *Hatmü'l-Evliyâ* ve *velâyet* (velîlik) teorisiyle sonraki yüzyıllarda İbnü'l-Arabî'ye dek uzanan epistemolojik ve kozmolojik mirası etkiledi.
 
 ---
 
@@ -45,11 +45,22 @@ Hallâc'ın idamından (922) sonraki dönemde sûfî müellifler, tasavvufun Kur
 1. **Ebû Nasr es-Serrâc (ö. 988) — *el-Lüma' fi't-Tasavvuf*:** İlk kapsamlı savunma ve ıstılah kitabı; *şatahat* ifadelerini bağlama oturtan ilk te'villeri içerir.
 2. **Ebû Bekir el-Kelâbâzî (ö. 990) — *et-Taarruf li Mezhebi Ehli't-Tasavvuf*:** Sûfîlerin itikadi görüşlerini Ehl-i Sünnet kelâmıyla uyumlu biçimde sergileyen temel metin.
 3. **Ebû Tâlib el-Mekkî (ö. 996) — *Kûtü'l-Kulûb*:** İbadetlerin iç anlamı ve ahlak eğitimi üzerine, Gazzâlî'yi derinden etkileyecek başyapıt.
-4. **Abdülkerîm el-Kuşeyrî (ö. 1045) — *er-Risâletü'l-Kuşeyriyye*:** Yüzyıllar boyunca tekke ve medreselerde okutulan klasik el kitabı; biyografiler, ıstılahlar ve hâller/makamlar sistematiği.
+4. **Abdülkerîm el-Kuşeyrî (ö. 1072) — *er-Risâletü'l-Kuşeyriyye* (telifi 1045–1046):** Yüzyıllar boyunca tekke ve medreselerde okutulan klasik el kitabı; biyografiler, ıstılahlar ve hâller/makamlar sistematiği.
 5. **Ali b. Osman el-Hücvirî (ö. 1072?) — *Keşfü'l-Mahcûb*:** Farsça yazılmış en eski tasavvuf klasiği; erken sûfî fırkalarını ve *sahv–sekr* tartışmasını karşılaştırmalı inceler.
 
 ### Gazzâlî'nin Büyük Sentezi
 **Ebû Hâmid el-Gazzâlî (ö. 1111)**, derin bir epistemolojik krizin ardından Bağdat Nizâmiye Medresesi'ndeki görevini bırakarak tasavvufa yöneldi (*el-Münkız mine'd-Dalâl*). Başyapıtı ***İhyâü Ulûmi'd-Dîn***'de fıkhın dış şeklini, kelâmın rasyonel savunusunu ve tasavvufun kalp disiplinini birleştirerek tasavvufun ana akım İslam medeniyeti içinde meşru ve kurucu bir ilim olarak yerleşmesini sağladı.
+
+```mermaid
+flowchart TD
+    Z["Zühd Hareketi (7-8. yy)\nHasan-ı Basrî · Râbia el-Adeviyye"] --> B["Bağdat Ekolü (Sahv / Ayıklık)\nMuhâsibî · Cüneyd-i Bağdâdî"]
+    Z --> H["Horasan-Nîşâbur (Sekr / Melâmet)\nBâyezîd · Hamdûn el-Kassâr"]
+    B --> T["Klasik Tedvin (10-11. yy)\nSerrâc · Kelâbâzî · Mekkî · Kuşeyrî · Hücvirî"]
+    H --> T
+    H --> HA["Hallâc Kırılması (922)\nŞatahat & Fıkhî-Siyasi Gerilim"]
+    HA --> T
+    T --> G["Gazzâlî Sentezi (ö. 1111)\nİhyâü Ulûmi'd-Dîn"]
+```
 
 ---
 

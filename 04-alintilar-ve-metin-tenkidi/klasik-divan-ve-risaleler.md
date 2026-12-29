@@ -1,6 +1,6 @@
 # Klasik Divan ve Risalelerden Seçkin Alıntılar ve Metin Tenkidi
 
-> [← Yapay Zeka, İnsan-ı Kâmil ve Bilinç](../03-yarini-gelecek-perspektifi/03-yapay-zeka-insan-i-kamil-ve-bilinc.md) · [Ana Sayfa](../README.md) · [Sonraki: Karşılaştırmalı Şerhler →](./karsilastirmali-serhler.md)
+> [← Yapay Zeka, İnsan-ı Kâmil ve Bilinç](../03-yarini-gelecek-perspektifi/03-yapay-zeka-insan-i-kamil-ve-bilinc.md) · [Ana Sayfa](../README.md) · [Sonraki: Apokrif Sözler ve Vaka Analizleri →](./apokrif-sozler-ve-vaka-analizleri.md)
 
 Bu dosya, tasavvuf geleneğinin farklı dönemlerinden **bağlamı ve kaynağı belirtilmiş** seçkin ifadeleri ve sosyal medyada sıkça karşılaşılan apokrif (uydurma / yanlış atfedilen) sözleri ayıklamak için kullanılan **metin tenkidi protokolünü** bir araya getirir.
 
@@ -23,7 +23,7 @@ Bu dosya, tasavvuf geleneğinin farklı dönemlerinden **bağlamı ve kaynağı 
 - **Bağlam:** Kuşeyrî, *er-Risâletü'l-Kuşeyriyye* (tasavvufun zâhirî ölçütlerle bağı).
 - **Şerh Notu:** Bağdat *sahv* ekolünün en meşhur denge ilkesidir; bâtınî tecrübenin şer'î ve ilmî ölçünün dışına çıkamayacağını ilan eder.
 
-### Abdülkerîm el-Kuşeyrî (ö. 1045)
+### Abdülkerîm el-Kuşeyrî (ö. 1072)
 > *"Tasavvuf, kulun kendi nefsinden çıkıp Hakk'ın hakikatiyle diri kalması ve halk arasında edeple durmasıdır."*
 - **Bağlam:** *er-Risâletü'l-Kuşeyriyye* (*et-Tasavvuf* bâbı) özeti.
 - **Şerh Notu:** Erken klasik dönemde tasavvufun soyut mistisizm değil, hem içsel hem toplumsal bir **ahlak ve edep** disiplini olarak tanımlandığını gösterir.
@@ -74,6 +74,7 @@ Dijital çağda *"Mevlânâ"*, *"Yunus Emre"*, *"Şems-i Tebrîzî"* veya *"İbn
 
 ## İlgili Okumalar
 
+- [Apokrif Sözler ve Vaka Analizleri](./apokrif-sozler-ve-vaka-analizleri.md)
 - [Karşılaştırmalı Şerhler](./karsilastirmali-serhler.md)
 - [Dijital Cemaat ve Algoritmik Zikir](../02-bugunu-modern-donem/03-dijital-cemaat-ve-algoritmik-zikir.md)
 - [Kaynakça](../docs/kaynakca.md)

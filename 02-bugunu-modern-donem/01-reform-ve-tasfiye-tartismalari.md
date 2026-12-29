@@ -1,6 +1,6 @@
 # Reform ve Tasfiye Tartışmaları: Modernleşme Çağında Tasavvuf
 
-> [← Vahdet-i Vücûd ve İrfan](../01-dunu-tarihce/04-vahdet-i-vucud-ve-irfan.md) · [Ana Sayfa](../README.md) · [Sonraki: Küreselleşme ve Batı Okumaları →](./02-kuresellesme-ve-bati-okumalari.md)
+> [← Kadın Sûfîler ve İrfan](../01-dunu-tarihce/06-kadin-sufiler-ve-irfan.md) · [Ana Sayfa](../README.md) · [Sonraki: Küreselleşme ve Batı Okumaları →](./02-kuresellesme-ve-bati-okumalari.md)
 
 18. yüzyılın sonundan 20. yüzyıla uzanan süreçte İslam dünyası; siyasi gerileme, sömürgecilik, ulus-devletleşme ve pozitivist bilim algısı karşısında derin bir özeleştiri dalgasına girdi. Bu dönemde tasavvuf, hem içeriden (ıslahatçı ve Selefi eleştiriler) hem de dışarıdan (devlet merkezli modernleşme ve seküler hukuk düzenlemeleri) yoğun bir sorgulamaya ve kurumsal dönüşüme tabi tutuldu.
 
